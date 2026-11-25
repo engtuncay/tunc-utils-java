@@ -4,7 +4,7 @@ import ozpasyazilim.utils.core.FiConsole;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.log.MetaLogType;
+import ozpasyazilim.utils.log.FiMetaLogType;
 
 public class FdrFkbList extends Fdr<FkbList> {
 
@@ -47,8 +47,8 @@ public class FdrFkbList extends Fdr<FkbList> {
     super(boResult, message);
   }
 
-  public FdrFkbList(Boolean boResult, String message, MetaLogType metaLogType) {
-    super(boResult, message, metaLogType);
+  public FdrFkbList(Boolean boResult, String message, FiMetaLogType fiMetaLogType) {
+    super(boResult, message, fiMetaLogType);
   }
 
   public FdrFkbList(Boolean boResult, String txMessage, Boolean boAddException) {

@@ -6,7 +6,11 @@ import ozpasyazilim.utils.gui.fxcomponents.FxMigPane;
 import ozpasyazilim.utils.mvc.IFiModView;
 
 /**
- * Toolbar-Content-Footer üç alandan oluşur.
+ * Root içerisinde Toolbar-Content-Footer üç alandan oluşur. Hepsi migpane'dir.
+ * <p>
+ * root : lcgInset5Gap55 , digerleri lcgInset0Gap55
+ * <p>
+ * toolbar ve footer : lcgNoGrid , content : lcgGrid
  */
 public class FxWindowView implements IFiModView {
 

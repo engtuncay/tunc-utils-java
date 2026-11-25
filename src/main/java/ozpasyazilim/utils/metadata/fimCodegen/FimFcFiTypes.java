@@ -39,8 +39,8 @@ public class FimFcFiTypes {
     return fim;
   }
 
-  public static FiMeta fBool() {
-    FiMeta fim = new FiMeta("fBool");
+  public static FiMeta fbool() {
+    FiMeta fim = new FiMeta("fbool");
     fim.setFtTxValue("bool");
 
     return fim;

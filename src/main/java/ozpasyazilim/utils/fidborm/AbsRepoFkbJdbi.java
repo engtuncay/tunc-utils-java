@@ -87,11 +87,11 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       FiRunTime fiRunTime1 = new FiRunTime("Sorgu Çalıştırma");
       FkbList fkbListResult = getJdbi().withHandle(handle -> {
-          Query query = handle.createQuery(FiQueryUtils.stoj(fiQuery.getTxQuery()));
-          List<Fkb> list = query.bindMap(fiQuery.getFkbParams())
-            .map(new FiKeyBeanMapper(false))
-            .list();
-          return new FkbList(list);
+        Query query = handle.createQuery(FiQueryUtils.stoj(fiQuery.getTxQuery()));
+        List<Fkb> list = query.bindMap(fiQuery.getFkbParams())
+          .map(new FiKeyBeanMapper(false))
+          .list();
+        return new FkbList(list);
       });
       fiRunTime1.endTimerAndLog();
       fdr.setFdBoResult(true);
@@ -113,9 +113,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       List<Fkb> result = getJdbi().withHandle(handle -> {
         return handle.createQuery(FiQueryUtils.stoj(fiQuery.getTxQuery()))
-            .bindMap(fiQuery.getFkbParams())
-            .map(new FiKeyBeanMapper(false))
-            .list();
+          .bindMap(fiQuery.getFkbParams())
+          .map(new FiKeyBeanMapper(false))
+          .list();
       });
 
       //FkbList fkbList = new FkbList(result);
@@ -157,9 +157,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       Optional<Fkb> result = getJdbi().withHandle(handle -> {
         return handle.createQuery(FiQueryUtils.stoj(sqlQuery))
-            .bindMap(mapBind)
-            .map(new FiKeyBeanMapper(false))
-            .findOne();
+          .bindMap(mapBind)
+          .map(new FiKeyBeanMapper(false))
+          .findOne();
       });
 
       result.ifPresent(fdr::setValue); //if (result.isPresent()) fdr.setValue(result.get());
@@ -183,9 +183,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       Optional<Fkb> result = getJdbi().withHandle(handle -> {
         return handle.createQuery(FiQueryUtils.stoj(sqlQuery))
-            .bindMap(mapBind)
-            .map(new FiKeyBeanMapper(false))
-            .findOne();
+          .bindMap(mapBind)
+          .map(new FiKeyBeanMapper(false))
+          .findOne();
       });
 
       result.ifPresent(fdr::setFdFkbVal);
@@ -219,9 +219,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       Optional<PrmEnt> result = getJdbi().withHandle(handle -> {
         return handle.select(FiQueryUtils.stoj(sql))
-            .bindMap(mapParam)
-            .mapTo(resultClazz)
-            .findFirst();
+          .bindMap(mapParam)
+          .mapTo(resultClazz)
+          .findFirst();
       });
       result.ifPresent(fdr::setValue);
       fdr.setFdBoResult(true);
@@ -247,9 +247,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       Optional<Integer> result = getJdbi().withHandle(handle -> {
         return handle.select(FiQueryUtils.stoj(sql))
-            .bindMap(mapParam)
-            .mapTo(Integer.class)
-            .findFirst();
+          .bindMap(mapParam)
+          .mapTo(Integer.class)
+          .findFirst();
       });
 
       result.ifPresent(fdr::setFdLnVal);
@@ -278,9 +278,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       Optional<String> result = getJdbi().withHandle(handle -> {
         return handle.select(FiQueryUtils.stoj(sql))
-            .bindMap(fkbParams)
-            .mapTo(String.class)
-            .findFirst();
+          .bindMap(fkbParams)
+          .mapTo(String.class)
+          .findFirst();
       });
 
       result.ifPresent(fdr::setFdTxVal);
@@ -309,9 +309,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       Optional<Integer> result = getJdbi().withHandle(handle -> {
         return handle.select(FiQueryUtils.stoj(sql))
-            .bindMap(fkbParams)
-            .mapTo(Integer.class)
-            .findFirst();
+          .bindMap(fkbParams)
+          .mapTo(Integer.class)
+          .findFirst();
       });
 
       result.ifPresent(fdr::setFdLnVal);
@@ -363,8 +363,8 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       Integer rowCountUpdate = getJdbi().withHandle(handle -> {
         return handle.createUpdate(FiQueryUtils.stojExcludable1(txUpdateQuery))
-            .bindMap(fkbParams)
-            .execute(); // returns row count updated
+          .bindMap(fkbParams)
+          .execute(); // returns row count updated
       });
       //Loghelperr.getInstance(getClass()).debug("Row Count Update:"+rowCountUpdate);
       fdrMain.setBoResultAndRowsAff(true, rowCountUpdate);
@@ -392,8 +392,8 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       Integer rowCountUpdate = getJdbi().withHandle(handle -> {
         return handle.createUpdate(FiQueryUtils.stoj(insertQuery))
-            .bindMap(fiMapParams)
-            .execute(); // returns row count updated
+          .bindMap(fiMapParams)
+          .execute(); // returns row count updated
       });
       //Loghelperr.getInstance(getClass()).debug("Row Count Update:"+rowCountUpdate);
       //fiDbResult.setLnSuccessWithUpBoResult(1, rowCountUpdate);
@@ -415,8 +415,8 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       Integer rowCountUpdate = getJdbi().withHandle(handle -> {
         return handle.createUpdate(FiQueryUtils.stoj(insertQuery))
-            .bindMap(fiMapParams)
-            .execute(); // returns row count updated
+          .bindMap(fiMapParams)
+          .execute(); // returns row count updated
       });
       //Loghelperr.getInstance(getClass()).debug("Row Count Update:"+rowCountUpdate);
       //fiDbResult.setLnSuccessWithUpBoResult(1, rowCountUpdate);
@@ -444,8 +444,8 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     Fdr fdrMain = new Fdr();
     try {
       Integer rowCountUpdate = handle.createUpdate(FiQueryUtils.stoj(txQuery))
-          .bindMap(fiMapParams)
-          .execute(); // returns row count updated;
+        .bindMap(fiMapParams)
+        .execute(); // returns row count updated;
       //Loghelperr.getInstance(getClass()).debug("Row Count Update:"+rowCountUpdate);
       //fiDbResult.setLnSuccessWithUpBoResult(1, rowCountUpdate);
       fdrMain.setBoResultAndRowsAff(true, rowCountUpdate);
@@ -471,8 +471,8 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     Fdr fdrMain = new Fdr();
     try {
       Integer rowCountUpdate = handle.createUpdate(FiQueryUtils.stoj(txQuery))
-          .bindMap(fiMapParams)
-          .execute(); // returns row count updated;
+        .bindMap(fiMapParams)
+        .execute(); // returns row count updated;
       //Loghelperr.getInstance(getClass()).debug("Row Count Update:"+rowCountUpdate);
       //fiDbResult.setLnSuccessWithUpBoResult(1, rowCountUpdate);
       fdrMain.setBoResultAndRowsAff(true, rowCountUpdate);
@@ -498,8 +498,8 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     Fdr fdrMain = new Fdr();
     try {
       Integer rowCountUpdate = handle.createUpdate(FiQueryUtils.stoj(insertQuery))
-          .bindMap(fiMapParams)
-          .execute(); // returns row count updated;
+        .bindMap(fiMapParams)
+        .execute(); // returns row count updated;
       //Loghelperr.getInstance(getClass()).debug("Row Count Update:"+rowCountUpdate);
       //fiDbResult.setLnSuccessWithUpBoResult(1, rowCountUpdate);
       fdrMain.setBoResultAndRowsAff(true, rowCountUpdate);
@@ -518,9 +518,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     try {
       List<EntMethodClazz> result = getJdbi().withHandle(handle -> {
         return handle.createQuery(FiQueryUtils.stoj(sqlQuery))
-            .bindMap(mapBind)
-            .mapToBean(clazz)
-            .list();
+          .bindMap(mapBind)
+          .mapToBean(clazz)
+          .list();
       });
       fdr.setBoResultAndValue(true, result, 1);
     } catch (Exception ex) {
@@ -687,9 +687,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
 
     try {
       Optional<Integer> result = handle.select(FiQueryUtils.stoj(sqlQuery))
-          .bindMap(map)
-          .mapTo(Integer.class)
-          .findFirst();
+        .bindMap(map)
+        .mapTo(Integer.class)
+        .findFirst();
       fdr.setBoResultAndValue(true, result, 1);
     } catch (Exception ex) {
       Loghelper.errorLog(getClass(), "Query Problem");
@@ -733,8 +733,8 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
       }
 
       Integer rowCountUpdate = handle.createUpdate(sql)
-          .bindMap(fkbEntity)
-          .execute(); // returns row count updated
+        .bindMap(fkbEntity)
+        .execute(); // returns row count updated
       fdrMain.setFdBoResult(true);
       fdrMain.setRowsAffected(rowCountUpdate);
     } catch (Exception ex) {
@@ -852,7 +852,7 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
 
     if (fdrMain.isFalseBoResult()) return fdrMain;
 
-    fiQuery1.logQueryAndParams();
+    //fiQuery1.logQueryAndParams();
 
     return jdInsertFiQuery(fiQuery1);
   }
@@ -924,11 +924,11 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
 
   /**
    * Select * From (Optional) Where (FicListWhere)
+   * <p>
+   * FicListWhere tanımlanırsa ekler, optionaldır**.
    *
-   * FicListWhere tanımlanırsa ekler, optionaldır.
-   *
-   * @param fkbParams
-   * @param ficListWhere
+   * @param fkbParams    fkbParams
+   * @param ficListWhere ficListWhere
    * @return
    */
   public Fdr osSelAllByOptFclWhere(Fkb fkbParams, FicList ficListWhere) {
@@ -938,7 +938,7 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
 
     FiQugenMs.selAllByOptFclWhere(fiQuery);
 
-    fiQuery.logQueryAndParams();
+    //fiQuery.logQueryAndParams();
 
     return jdSelectAsFkbList(fiQuery);
   }
@@ -958,9 +958,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
 
     Fdr fdrCountQuery = FiQugenMs.genCountQueryByCandId(fiQuery);
 
-    fiQuery.logQueryAndParams();
+    //fiQuery.logQueryAndParams();
 
-    if(fdrCountQuery.isFalseBoResult()) {
+    if (fdrCountQuery.isFalseBoResult()) {
       return fdrCountQuery;
     }
 

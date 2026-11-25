@@ -3522,7 +3522,7 @@ public abstract class AbsRepoGenJdbi<EntClazz> extends AbsRepoGenMainJdbi<EntCla
    */
   public Fdr jdhUpdateFkbByFec(FiQuery fiQuery, Handle handle) {
     FiQugenMs.upQueryByFec(fiQuery);
-    fiQuery.logQueryAndParams();
+    //fiQuery.logQueryAndParams();
     return jdhUpdateBindMap(fiQuery.getTxQuery(), fiQuery.getFkbParams(), handle);
   }
 }

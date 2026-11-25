@@ -3,13 +3,12 @@ package ozpasyazilim.utils.returntypes;
 import javafx.util.Pair;
 import ozpasyazilim.utils.annotations.FiReview;
 import ozpasyazilim.utils.core.*;
-
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.datatypes.Fks;
 import ozpasyazilim.utils.log.FieLog;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.log.MetaLogType;
+import ozpasyazilim.utils.log.FiMetaLogType;
 
 import java.util.*;
 
@@ -197,6 +196,11 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
    */
   Boolean boCloseDialog;
 
+  /**
+   * Fdr ile birlikte bir obje döndürmek için kullanılır
+   */
+  private Object fdObjVal;
+
 //  /**
 //   * Form kaydedilirken hatalı sonuç olduğunda, error dialogu gösterilmemesi için kullanılır
 //   *
@@ -253,10 +257,10 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
     this.fdTxMessage = fdTxMessage;
   }
 
-  public Fdr(Boolean fdBoResult, String fdTxMessage, MetaLogType metaLogType) {
+  public Fdr(Boolean fdBoResult, String fdTxMessage, FiMetaLogType fiMetaLogType) {
     this.fdBoResult = fdBoResult;
     this.fdTxMessage = fdTxMessage;
-    addLog(fdTxMessage, metaLogType);
+    addLog(fdTxMessage, fiMetaLogType);
   }
 
   public Fdr(Boolean fdBoResult, String txMessage, Boolean boAddException) {
@@ -506,6 +510,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
 
   /**
    * Exception listesindeki ilk exception döner, yoksa null döner
+   *
    * @return
    */
   public Exception getFdException() {
@@ -598,7 +603,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
       getFdListFdrExceptInit().addAll(fdrSubWork.getFdListFdrExceptInit());
     }
 
-    if (! fdrSubWork.getFdListExceptionNtn().isEmpty() ) {
+    if (!fdrSubWork.getFdListExceptionNtn().isEmpty()) {
       getFdListExceptionInit().addAll(fdrSubWork.getFdListExceptionInit());
     }
 
@@ -665,7 +670,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
 //      // getFdListExceptionInit().add(fdrSubWork.getFdException());
 //    }
 
-    if (!fdrSubWork.getFdListExceptionNtn().isEmpty() ) {
+    if (!fdrSubWork.getFdListExceptionNtn().isEmpty()) {
       getFdListExceptionInit().addAll(fdrSubWork.getFdListExceptionInit());
     }
 
@@ -945,6 +950,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
 
   /**
    * Sadece False'ları kapsar , null false olarak kabul edilmez
+   *
    * @return
    */
   public boolean isFalseBoResult() {
@@ -1123,11 +1129,11 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
     getFdLogListInit().add(log);
   }
 
-  public void addLog(String txMessage, MetaLogType metaLogType) {
+  public void addLog(String txMessage, FiMetaLogType fiMetaLogType) {
     if (getBoLockAddLogNtn()) {
       Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
     }
-    getFdLogListInit().add(new FieLog(txMessage, metaLogType));
+    getFdLogListInit().add(new FieLog(txMessage, fiMetaLogType));
   }
 
   public Fdr addLogInfo(String txMessage) {
@@ -1136,7 +1142,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
       Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
     }
     //if(getBoLockAddLogNtn()) throw new RuntimeException("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.INFO));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.INFOFE));
     return this;
   }
 
@@ -1146,7 +1152,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
       Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
     }
     //if(getBoLockAddLogNtn()) throw new RuntimeException("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.FAIL));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.FAIL));
     return this;
   }
 
@@ -1155,57 +1161,57 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
       Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
     }
     //if(getBoLockAddLogNtn()) throw new RuntimeException("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.INFOBACK));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.INFOBACK));
     return this;
   }
 
   public Fdr addLogStep(String txMessage) {
     if (getBoLockAddLogNtn()) Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
     //if(getBoLockAddLogNtn()) throw new RuntimeException("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.STEP));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.STEP));
     return this;
   }
 
   public Fdr<EntClazz> addLogError(String txMessage) {
     if (getBoLockAddLogNtn()) Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.ERROR));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.ERROR));
     return this;
   }
 
   public Fdr<EntClazz> addLogErrorFe(String txMessage) {
     if (getBoLockAddLogNtn()) Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.ERRORFE));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.ERRORFE));
     return this;
   }
 
   public Fdr<EntClazz> addLogErrorBack(String txMessage) {
     if (getBoLockAddLogNtn()) Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.ERRBACK));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.ERRBACK));
     return this;
   }
 
   public void addLogWarn(String txMessage) {
     if (getBoLockAddLogNtn()) Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.WARN));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.WARN));
   }
 
   public void addLogWarnFe(String txMessage) {
     if (getBoLockAddLogNtn()) Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.WARNFE));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.WARNFE));
   }
 
   public void addLogWarnBack(String txMessage) {
     if (getBoLockAddLogNtn()) Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.WARNBACK));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.WARNBACK));
   }
 
   public void addLogAlert(String txMessage) {
     if (getBoLockAddLogNtn()) Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.ALERT));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.ALERT));
   }
 
   public void addLogTypeLog(String txMessage) {
-    getFdLogListInit().add(new FieLog(txMessage, MetaLogType.LOG));
+    getFdLogListInit().add(new FieLog(txMessage, FiMetaLogType.LOG));
   }
 
   public String getTxLogsAndMessage() {
@@ -1218,7 +1224,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
     int index = 0;
     for (FieLog fieLog : getFdLogListInit()) {
       if (index > 0) sb.append("\n");
-      if (fieLog.getTxLogTypeNtn().equals(MetaLogType.ERROR.toString())) {
+      if (fieLog.getTxLogTypeNtn().equals(FiMetaLogType.ERROR.toString())) {
         sb.append("HATA !!! : ");
       }
       sb.append(fieLog.getFieTxMessage());
@@ -1233,7 +1239,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
     int index = 0;
     for (FieLog fieLog : getFdLogListInit()) {
       if (index > 0) sb.append("\n");
-      if (fieLog.getTxLogTypeNtn().equals(MetaLogType.ERROR.toString())) {
+      if (fieLog.getTxLogTypeNtn().equals(FiMetaLogType.ERROR.toString())) {
         sb.append(fieLog.getFieTxMessage());
       }
       index++;
@@ -1288,7 +1294,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
     boolean boErrorExist = false;
     for (FieLog fieLog : getFdLogListInit()) {
       if (index > 0) sb.append("\n");
-      if (fieLog.getFieTxMessage().equals(MetaLogType.ERROR.toString())) {
+      if (fieLog.getFieTxMessage().equals(FiMetaLogType.ERROR.toString())) {
         boErrorExist = true;
         sb.append("HATA !!! : ");
       }
@@ -1361,7 +1367,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
     if (getBoLockAddLogNtn()) Loghelper.get(getClass()).debug("Error: Added Log to Blocked Fdr !!!!!!!!");
     if (!listExceptionInit.isEmpty()) {
       for (Exception exception1 : listExceptionInit) {
-        getFdLogListInit().add(new FieLog(FiException.TosSummary(exception1), MetaLogType.ERROR));
+        getFdLogListInit().add(new FieLog(FiException.TosSummary(exception1), FiMetaLogType.ERROR));
       }
     }
   }
@@ -1530,8 +1536,8 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
 
     Loghelper.get(getClass()).debug("FkbList Size:" + getFdFkbListValInit().size());
 
-    if(!getFdFkbListValInit().isEmpty()) {
-      Loghelper.get(getClass()).debug("Fkb Entity (1):\n"+FiConsole.textFkb(getFdFkbListValInit().get(0)));
+    if (!getFdFkbListValInit().isEmpty()) {
+      Loghelper.get(getClass()).debug("Fkb Entity (1):\n" + FiConsole.textFkb(getFdFkbListValInit().get(0)));
     }
 
 //    if (!getFdFkbListValNtn().isEmpty()) {
@@ -1566,7 +1572,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
       sb.append("Logs:\n").append(getLogsAllTos()).append("\n");
     }
 
-    if(!getFdFkbListValInit().isEmpty()) {
+    if (!getFdFkbListValInit().isEmpty()) {
       sb.append("FkbList Size:").append(getFdFkbListValInit().size()).append("\n");
       sb.append("Fkb Entity (1) \n").append(FiConsole.textFkb(getFdFkbListValInit().get(0))).append("\n");
     }
@@ -1574,9 +1580,9 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
     return sb.toString();
   }
 
-  public boolean hasLogType(MetaLogType metaLogType) {
+  public boolean hasLogType(FiMetaLogType fiMetaLogType) {
     for (FieLog fieLog : getFdLogListInit()) {
-      if (metaLogType.toString().equals(fieLog.getFieTxLogType())) {
+      if (fiMetaLogType.toString().equals(fieLog.getFieTxLogType())) {
         return true;
       }
     }
@@ -1665,5 +1671,13 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
 
   public void setFdFksVal(Fks fdFksVal) {
     this.fdFksVal = fdFksVal;
+  }
+
+  public Object getFdObjVal() {
+    return fdObjVal;
+  }
+
+  public void setFdObjVal(Object fdObjVal) {
+    this.fdObjVal = fdObjVal;
   }
 }

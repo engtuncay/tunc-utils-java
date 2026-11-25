@@ -250,7 +250,7 @@ public class FxEditorFactory {
 
       // 26-04-21
       if (FiString.equalsAny(fcTxFieldType
-        , FimFcFiTypes.fBool().getValue())
+        , FimFcFiTypes.fbool().getValue())
       ) {
         txClassName = FxCheckBox.class.getName();
       }
@@ -263,7 +263,7 @@ public class FxEditorFactory {
       }
 
       if (FiString.equalsAny(fcTxFieldType
-        , FimFcFiTypes.fBool().getValue()
+        , FimFcFiTypes.fbool().getValue()
         , FimFcFiTypes.fBit().getValue())
       ) {
         txClassName = FxCheckBox.class.getName();
@@ -303,7 +303,7 @@ public class FxEditorFactory {
 
       // 26-04-21
       if (FiString.equalsAny(fcTxFieldType
-        , FimFcFiTypes.fBool().getValue()
+        , FimFcFiTypes.fbool().getValue()
         , FimFcFiTypes.fBit().getValue()
       )) {
         txClassName = FxCheckBox.class.getName();
@@ -852,7 +852,7 @@ public class FxEditorFactory {
     }
 
     if (colType == OzColType.Boolean) {
-      refFiCol.setFcTxFieldType(FimFcFiTypes.fBool().getValue());
+      refFiCol.setFcTxFieldType(FimFcFiTypes.fbool().getValue());
       return;
     }
 
@@ -1112,8 +1112,8 @@ public class FxEditorFactory {
 
   public static <E> E bindFormToEntityByEditorNode(List<? extends IFiCol> listColumns, Class<E> clazz) {
 
-    return bindFormToEntityMainByNode(listColumns, clazz, iFiTableCol -> {
-      return getNodeObjValue(iFiTableCol, iFiTableCol.getColEditorClass());
+    return bindFormToEntityMainByNode(listColumns, clazz, iFiCol -> {
+      return getNodeObjValue(iFiCol, iFiCol.getColEditorClass());
     });
 
   }

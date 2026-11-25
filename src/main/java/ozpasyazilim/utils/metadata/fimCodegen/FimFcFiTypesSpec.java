@@ -29,7 +29,7 @@ public class FimFcFiTypesSpec {
 
   public static boolean isBool(String txFieldType) {
     return FiString.equalsAny(txFieldType
-        , FimFcFiTypes.fBool().getValue()
+        , FimFcFiTypes.fbool().getValue()
         , FimFcFiTypes.fBit().getValue()
     );
   }

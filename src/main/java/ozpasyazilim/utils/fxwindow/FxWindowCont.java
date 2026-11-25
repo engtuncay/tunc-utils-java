@@ -7,7 +7,7 @@ import ozpasyazilim.utils.gui.fxcomponents.FxButton;
 import ozpasyazilim.utils.mvc.AbsFiModBaseCont;
 
 /**
- * Common Window
+ * Common Window (in util class)
  */
 public class FxWindowCont extends AbsFiModBaseCont {
 

@@ -16,12 +16,12 @@ public class FieLog {
 
     public FieLog(String fieTxMessage) {
         setFieTxMessage(fieTxMessage);
-        setFieTxLogType(MetaLogType.INFO.toString());
+        setFieTxLogType(FiMetaLogType.INFOFE.toString());
     }
 
-    public FieLog(String fieTxMessage, MetaLogType metaLogType) {
+    public FieLog(String fieTxMessage, FiMetaLogType fiMetaLogType) {
         setFieTxMessage(fieTxMessage);
-        setFieTxLogType(metaLogType.toString());
+        setFieTxLogType(fiMetaLogType.toString());
     }
 
     // Getter and Setter
