@@ -36,7 +36,7 @@ public class ComboItemText {
 //	public ComboItem() {
 //	}
 
-	public static ComboItemText build(Object objLabel, Object objValue) {
+	public static ComboItemText buiLabelValue(Object objLabel, Object objValue) {
 		ComboItemText comboItem = new ComboItemText(objLabel.toString(), objValue.toString());
 		return comboItem;
 	}

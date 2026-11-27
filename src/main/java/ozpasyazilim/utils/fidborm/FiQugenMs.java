@@ -41,7 +41,7 @@ public class FiQugenMs {
     // FimFcSql.sfWhere();
 
     String template = "DELETE {{sfTableName}} \n"
-        + " WHERE {{sfWhere}} ";
+      + " WHERE {{sfWhere}} ";
 
     StringBuilder sbWhereBlock = new StringBuilder();
 
@@ -106,8 +106,12 @@ public class FiQugenMs {
 
     String txTableName = null;
 
+    if (fiQuery.getAbsFecTable() != null) {
+      txTableName = fiQuery.getAbsFecTableNtn().getTxTableNameByFec();
+    }
+
     String template = "SELECT {{sfFields}}\n" +
-        "FROM {{sfTableName}}\n";
+      "FROM {{sfTableName}}\n";
 
     StringBuilder sbTxFields = new StringBuilder();
     StringBuilder sbTxWhere = new StringBuilder();
@@ -196,7 +200,7 @@ public class FiQugenMs {
     String txTableName = null;
 
     String template = "SELECT {{sfFields}}\n" +
-        "FROM {{sfTableName}}\n";
+      "FROM {{sfTableName}}\n";
 
     if (fiQuery.getAbsFecTable() != null) {
       txTableName = fiQuery.getAbsFecTable().qcfTxSqTableName().getFcTxHeader();
@@ -289,7 +293,7 @@ public class FiQugenMs {
     String txTableName = null;
 
     String template = "SELECT *\n" +
-        "FROM {{sfTableName}}\n";
+      "FROM {{sfTableName}}\n";
 
     if (fiQuery.getAbsFecTable() != null) {
       txTableName = fiQuery.getAbsFecTable().qcfTxSqTableName().getFcTxHeader();
@@ -402,7 +406,7 @@ public class FiQugenMs {
     //FimFcSql.sfVarFields();
 
     String template = "INSERT INTO {{sfTableName}} ({{sfFields}})\n" +
-        " VALUES ( {{sfVarFields}} )";
+      " VALUES ( {{sfVarFields}} )";
 
     StringBuilder sbTxFieldsBlock = new StringBuilder();
     StringBuilder sbTxFieldsVar = new StringBuilder();
@@ -475,7 +479,7 @@ public class FiQugenMs {
     //FimFcSql.sfVarFields();
 
     String template = "INSERT INTO {{sfTableName}} ({{sfFields}})\n" +
-        " VALUES ( {{sfVarFields}} )";
+      " VALUES ( {{sfVarFields}} )";
 
     StringBuilder sbTxFieldsBlock = new StringBuilder();
     StringBuilder sbTxFieldsVar = new StringBuilder();
@@ -665,20 +669,20 @@ public class FiQugenMs {
 //    FimFcSql.sfVarFieldsUp();
 
     String template = "--sq202604221135 v1\n" +
-        "DECLARE @__count AS int = 0\n" +
-        "\n" +
-        "SELECT @__count = count(*) FROM {{sfTableName}}\n" +
-        "WHERE {{sfWhere}}\n" +
-        "\n" +
-        "IF @__count = 0 \n" +
-        "BEGIN\n" +
-        "  INSERT INTO {{sfTableName}} ({{sfFieldsIns}}) \n" +
-        "  VALUES ({{sfVarFieldsIns}}) \n" +
-        "END;\n" +
-        "\n" +
-        "UPDATE {{sfTableName}}\n" +
-        "SET {{sfVarFieldsUp}}\n" +
-        "WHERE {{sfWhere}}\n";
+      "DECLARE @__count AS int = 0\n" +
+      "\n" +
+      "SELECT @__count = count(*) FROM {{sfTableName}}\n" +
+      "WHERE {{sfWhere}}\n" +
+      "\n" +
+      "IF @__count = 0 \n" +
+      "BEGIN\n" +
+      "  INSERT INTO {{sfTableName}} ({{sfFieldsIns}}) \n" +
+      "  VALUES ({{sfVarFieldsIns}}) \n" +
+      "END;\n" +
+      "\n" +
+      "UPDATE {{sfTableName}}\n" +
+      "SET {{sfVarFieldsUp}}\n" +
+      "WHERE {{sfWhere}}\n";
 
     StringBuilder sbWhereBlock = new StringBuilder();
     // boş degilse parantez eklenecek
@@ -812,7 +816,7 @@ public class FiQugenMs {
     //FimQcSql.sfTableName();
 
     String template = "INSERT INTO {{sfTableName}} ({{sfTxFields}})\n" +
-        " VALUES ( {{sfTxFieldsVar}} )";
+      " VALUES ( {{sfTxFieldsVar}} )";
 
     StringBuilder sbTxFieldsBlock = new StringBuilder();
     StringBuilder sbTxFieldsVar = new StringBuilder();
@@ -876,7 +880,7 @@ public class FiQugenMs {
 //    FimFcSql.sfVarFieldsIns();
 
     String template = "INSERT INTO {{sfTableName}} ({{sfFields}})\n" +
-        " VALUES ( {{sfVarFieldsIns}} )";
+      " VALUES ( {{sfVarFieldsIns}} )";
 
     StringBuilder sbTxFieldsBlock = new StringBuilder();
     StringBuilder sbTxVarFieldsIns = new StringBuilder();
@@ -970,7 +974,7 @@ public class FiQugenMs {
 //     FimFcSql.sfTxWhere();
 
     String template = "DELETE {{sfTableName}} \n"
-        + " WHERE {{sfWhere}} ";
+      + " WHERE {{sfWhere}} ";
 
     StringBuilder sbWhereBlock = new StringBuilder();
 
@@ -1042,8 +1046,8 @@ public class FiQugenMs {
     FimFcSql.sfSelField();
 
     String template = "SELECT count({{sfSelField}})\n" +
-        "FROM {{sfTableName}}\n" +
-        "WHERE {{sfWhere}}";
+      "FROM {{sfTableName}}\n" +
+      "WHERE {{sfWhere}}";
 
     if (fiQuery.getAbsFecTable() != null) {
       txTableName = fiQuery.getAbsFecTable().qcfTxSqTableName().getFcTxHeader();
@@ -1152,14 +1156,14 @@ public class FiQugenMs {
     // FimQcSql.sfTxUpSetBlock();
 
     String template = "UPDATE {{sfTableName}} SET {{sfVarFieldsUp}} \n"
-        + " WHERE {{sfWhere}} ";
+      + " WHERE {{sfWhere}} ";
 
     StringBuilder sbUpSetBlock = new StringBuilder();
     StringBuilder sbWhereBlock = new StringBuilder();
 
     String txTableName = null;
 
-    if(fiQuery.getAbsFecTable() != null) {
+    if (fiQuery.getAbsFecTable() != null) {
       txTableName = fiQuery.getAbsFecTable().getFkfAllNtn().getSpecTxTableName();
     }
 
@@ -1176,7 +1180,7 @@ public class FiQugenMs {
         continue;
       }
 
-      if(fiCol.isIdAuto())continue;
+      if (fiCol.isIdAuto()) continue;
 
       if (FiBool.isTrue(fiCol.getFcBoWhereField())) {
         indexWhereBlock++;
@@ -1201,11 +1205,11 @@ public class FiQugenMs {
 
     if (indexWhereBlock == 0 || txTableName == null) {
 
-      if(indexWhereBlock == 0) {
+      if (indexWhereBlock == 0) {
         sql = "no where fields";
       }
 
-      if(FiString.isEmptyTrim(txTableName)) {
+      if (FiString.isEmptyTrim(txTableName)) {
         sql = "no tablename";
       }
 

@@ -201,6 +201,11 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
    */
   private Object fdObjVal;
 
+  /**
+   * Pop Mesaj (Warn) olarak gösterilecek mesaj
+   */
+  private String fdTxMessPopWarn;
+
 //  /**
 //   * Form kaydedilirken hatalı sonuç olduğunda, error dialogu gösterilmemesi için kullanılır
 //   *
@@ -1679,5 +1684,13 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
 
   public void setFdObjVal(Object fdObjVal) {
     this.fdObjVal = fdObjVal;
+  }
+
+  public String getFdTxMessPopWarn() {
+    return fdTxMessPopWarn;
+  }
+
+  public void setFdTxMessPopWarn(String fdTxMessPopWarn) {
+    this.fdTxMessPopWarn = fdTxMessPopWarn;
   }
 }

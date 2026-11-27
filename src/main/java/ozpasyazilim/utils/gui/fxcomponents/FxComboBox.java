@@ -154,7 +154,7 @@ public class FxComboBox<T> extends ComboBox<T> {
     public <PrmEnt> void addFiList(FxComboBox<ComboItemText> compCombo, List<PrmEnt> list, Function<PrmEnt, Object> fnValue, Function<PrmEnt, Object> fnLabel) {
 
         for (PrmEnt prmEnt : list) {
-            compCombo.addComboItem(ComboItemText.build(fnLabel.apply(prmEnt), fnValue.apply(prmEnt)));
+            compCombo.addComboItem(ComboItemText.buiLabelValue(fnLabel.apply(prmEnt), fnValue.apply(prmEnt)));
         }
 
     }

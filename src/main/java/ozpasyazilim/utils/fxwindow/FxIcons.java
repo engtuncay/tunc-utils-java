@@ -154,4 +154,8 @@ public class FxIcons {
   public static Icons525 getUnTickIcon() {
     return Icons525.TOGGLE_ON; // düğme basılmamış hali
   }
+
+  public static Icons525 getShareIcon() {
+    return Icons525.SHARE;
+  }
 }

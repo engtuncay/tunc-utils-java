@@ -6,8 +6,11 @@ import javafx.scene.input.KeyEvent;
 import ozpasyazilim.utils.annotations.FiDraft;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.gui.components.ComboItemText;
 import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.table.FiCol;
 
 import java.util.List;
 import java.util.function.Function;
@@ -89,7 +92,15 @@ public class FxComboBoxSimple extends FxComboBox<ComboItemText> {
 	public <PrmEnt> void addFiList(List<PrmEnt> list, Function<PrmEnt, Object> fnValue, Function<PrmEnt, Object> fnLabel) {
 
 		for (PrmEnt prmEnt : list) {
-			getItems().add(ComboItemText.build(fnLabel.apply(prmEnt), fnValue.apply(prmEnt)));
+			getItems().add(ComboItemText.buiLabelValue(fnLabel.apply(prmEnt), fnValue.apply(prmEnt)));
+		}
+
+	}
+
+	public void addFkbList(FkbList list, FiCol fnValue, FiCol fnLabel) {
+
+		for (Fkb fkb : list) {
+			getItems().add(ComboItemText.buiLabelValue(fkb.getFicVal(fnLabel), fkb.getFicVal(fnValue)));
 		}
 
 	}
