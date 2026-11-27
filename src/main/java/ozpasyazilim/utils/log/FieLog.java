@@ -3,9 +3,9 @@ package ozpasyazilim.utils.log;
 import ozpasyazilim.utils.fidbanno.FiTable;
 
 /**
- * Ore: Orak - Entity (Util Library)
+ * Fie: Fi - Entity Log (Util Library)
  * <p>
- * Orl : Orak Log
+ * Fi Prefix genel util class'lar için kullanılır. Fie ise Entity şeklinde sınıflar için kullanılır.
  */
 @FiTable
 public class FieLog {

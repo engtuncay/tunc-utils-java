@@ -13,7 +13,7 @@ import ozpasyazilim.utils.log.FiMetaLogType;
 import java.util.*;
 
 /**
- * Fi-Data-Return Class
+ * Fi-Data-Return Class - Genel Business Metodların Dönüş Tipidir
  * <p>
  * Ana Alanlar : fdBoResult,fdTxMessage,value, fdTxVal, fdFkbVal
  * <p>
