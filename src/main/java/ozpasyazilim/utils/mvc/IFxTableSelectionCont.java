@@ -8,9 +8,9 @@ package ozpasyazilim.utils.mvc;
 public interface IFxTableSelectionCont<EntClazz> extends IFiModCont {
 
 	// entitySelected
-	EntClazz getEntitySelected();
+	EntClazz getCrudEntitySelected();
 
-	void setEntitySelected(EntClazz entitySelected);
+	void setCrudEntitySelected(EntClazz crudEntitySelected);
 
 
 }

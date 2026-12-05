@@ -55,13 +55,13 @@ public class FxSimpleContGen<E> extends AbsFiModBaseCont implements IFxTableSele
 	}
 
 	@Override
-	public E getEntitySelected() {
+	public E getCrudEntitySelected() {
 		return entitySelected;
 	}
 
 	@Override
-	public void setEntitySelected(E entitySelected) {
-		this.entitySelected = entitySelected;
+	public void setCrudEntitySelected(E crudEntitySelected) {
+		this.entitySelected = crudEntitySelected;
 	}
 
 

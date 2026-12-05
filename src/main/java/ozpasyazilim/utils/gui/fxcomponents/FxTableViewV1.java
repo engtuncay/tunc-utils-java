@@ -2149,7 +2149,7 @@ public class FxTableViewV1<EntClazz> extends TableView<EntClazz> implements IFxC
 		setOnKeyReleased(event -> {
 			if (event.getCode() == KeyCode.ENTER) {
 				//getRunnableSelectAndClose().run();
-				iFxMosCont.setEntitySelected(getSelectionModel().getSelectedItem());
+				iFxMosCont.setCrudEntitySelected(getSelectionModel().getSelectedItem());
 				iFxMosCont.setCloseReason("done");
 				iFxMosCont.getFxStageInit().close();
 			}
@@ -2165,7 +2165,7 @@ public class FxTableViewV1<EntClazz> extends TableView<EntClazz> implements IFxC
 
 		onFiRowDoubleClickEvent(tableRow -> {
 			//getRunnableSelectAndClose().run();
-			iFxMosCont.setEntitySelected(getSelectionModel().getSelectedItem());
+			iFxMosCont.setCrudEntitySelected(getSelectionModel().getSelectedItem());
 			iFxMosCont.setCloseReason("done");
 			iFxMosCont.getFxStageInit().close();
 		});

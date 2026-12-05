@@ -2511,7 +2511,7 @@ public class FxTableViewV2<EntClazz> extends TableView<EntClazz> implements IFxC
     Object selectedItem = getSelectionModel().getSelectedItem();
     if (selectedItem == null) return;
 
-    iFxTableSelectionCont.setEntitySelected(selectedItem);
+    iFxTableSelectionCont.setCrudEntitySelected(selectedItem);
     iFxTableSelectionCont.setCloseReason("done");
     iFxTableSelectionCont.getFxStageInit().close();
   }
