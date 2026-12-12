@@ -206,6 +206,8 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
    */
   private String fdTxMessPopWarn;
 
+  private StringBuilder fdSbVal;
+
 //  /**
 //   * Form kaydedilirken hatalı sonuç olduğunda, error dialogu gösterilmemesi için kullanılır
 //   *
@@ -1692,5 +1694,13 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
 
   public void setFdTxMessPopWarn(String fdTxMessPopWarn) {
     this.fdTxMessPopWarn = fdTxMessPopWarn;
+  }
+
+  public StringBuilder getFdSbVal() {
+    return fdSbVal;
+  }
+
+  public void setFdSbVal(StringBuilder fdSbVal) {
+    this.fdSbVal = fdSbVal;
   }
 }
