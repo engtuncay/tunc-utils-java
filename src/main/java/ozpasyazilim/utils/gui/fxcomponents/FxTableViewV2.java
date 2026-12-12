@@ -606,6 +606,12 @@ public class FxTableViewV2<EntClazz> extends TableView<EntClazz> implements IFxC
     }
   }
 
+  public void addAllFicListAutoAsFkb(FicList ficList) {
+    for (FiCol fiCol : ficList) {
+      addFiColAutoAsFkb(fiCol);
+    }
+  }
+
   public void addFiColSelection() {
     FiCol fiTableCol = getFiColSelection();
     addFiColAuto(fiTableCol);
