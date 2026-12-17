@@ -10,6 +10,7 @@ import javax.swing.text.BadLocationException;
 import javax.swing.text.Document;
 
 public class AddingDocumentListenerJTextFieldSample {
+
 	public static void main(String args[]) {
 		final JFrame frame = new JFrame("Default Example");
 		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);

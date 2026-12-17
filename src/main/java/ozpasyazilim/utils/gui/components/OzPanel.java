@@ -83,26 +83,26 @@ public class OzPanel extends JXPanel {
 	}
 
 
-	public void setviewNotificationModelresult(ReturnObjectAbs modelresult) {
+//	public void setviewNotificationModelresult(ReturnObjectAbs modelresult) {
+//
+////		Toaster toasterManager = new Toaster();
+////		if (modelresult.getResult()) {
+////			toasterManager.showToaster("işlem başarılı");
+////		} else {
+////			toasterManager.showToaster("Başarısız işlem. Hata:" + modelresult.getMessageSpecial());
+////		}
 
-//		Toaster toasterManager = new Toaster();
-//		if (modelresult.getResult()) {
-//			toasterManager.showToaster("işlem başarılı");
-//		} else {
-//			toasterManager.showToaster("Başarısız işlem. Hata:" + modelresult.getMessageSpecial());
-//		}
-
-		Platform.runLater(() -> {
-			if (modelresult.getResult()) {
-				new FxPopNotification().showPopNotification("İşlem Başarılı");
-			} else {
-				new FxPopNotification().showPopNotification("Hata Oluştu...\n"+ modelresult.getMessageSpecial());
-			}
-		});
-
-
-
-	}
+//		Platform.runLater(() -> {
+//			if (modelresult.getResult()) {
+//				new FxPopNotification().showPopNotification("İşlem Başarılı");
+//			} else {
+//				new FxPopNotification().showPopNotification("Hata Oluştu...\n"+ modelresult.getMessageSpecial());
+//			}
+//		});
+//
+//
+//
+//	}
 
 	public void showMessageDialog(String message) {
 		//JOptionPane.showMessageDialog(null, message);

@@ -43,12 +43,12 @@ public class DMoneyFormattedField extends JTextField {
 		char[] nch = ns.toCharArray();
 		if (nch.length > 0) {
 			if (nch[0] == '-' && npb.equals("p")) {
-				OzPanel.getMessagePane(this)
-						.showInfoPane("Bu alana sadece pozitif sayı girebilirsiniz");
+//				OzPanel.getMessagePane(this)
+//						.showInfoPane("Bu alana sadece pozitif sayı girebilirsiniz");
 				return false;
 			} else if (nch[0] != '-' && npb.equals("n")) {
-				OzPanel.getMessagePane(this)
-						.showInfoPane("Bu alana sadece negatif sayı girebilirsiniz");
+//				OzPanel.getMessagePane(this)
+//						.showInfoPane("Bu alana sadece negatif sayı girebilirsiniz");
 				return false;
 			} else if (nch[0] == '.')
 				return false;
@@ -61,7 +61,7 @@ public class DMoneyFormattedField extends JTextField {
 		}
 
 		if (ns.length() > maxL) {
-			OzPanel.getMessagePane(this).showInfoPane("Bu alana daha fazla girdi yapamazsınız");
+//			OzPanel.getMessagePane(this).showInfoPane("Bu alana daha fazla girdi yapamazsınız");
 			return false;
 		}
 
@@ -70,14 +70,14 @@ public class DMoneyFormattedField extends JTextField {
 			if (nch[digit] < '0' || nch[digit] > '9') {
 				if (nch[digit] == '.') {
 					if (decimalNum == 0) {
-						OzPanel.getMessagePane(this)
-								.showInfoPane("Bu alana sadece Tamsayı girilebilir");
+//						OzPanel.getMessagePane(this)
+//								.showInfoPane("Bu alana sadece Tamsayı girilebilir");
 						return false;
 					} else
 						break;
 				}
-				OzPanel.getMessagePane(this).showInfoPane(
-						"Bu alana sadece sayısal değer girebilirsiniz :" + nch[digit]);
+				// OzPanel.getMessagePane(this).showInfoPane(
+				// 		"Bu alana sadece sayısal değer girebilirsiniz :" + nch[digit]);
 				
 				return false;
 			}
@@ -86,11 +86,11 @@ public class DMoneyFormattedField extends JTextField {
 		// System.out.println(digit+" "+digitNum);
 		if (digit > digNum) {
 			if (decimalNum == 0) {
-				OzPanel.getMessagePane(this).showInfoPane(
-						"Bu alana en fazla " + digitNum + " basamaklı tamsayı girebilirsiniz");
+//				OzPanel.getMessagePane(this).showInfoPane(
+//						"Bu alana en fazla " + digitNum + " basamaklı tamsayı girebilirsiniz");
 			} else
-				OzPanel.getMessagePane(this).showInfoPane(
-						"Bu alanın tamsayı kısmı enfazla " + digitNum + " basamaklı olabilir");
+//				OzPanel.getMessagePane(this).showInfoPane(
+//						"Bu alanın tamsayı kısmı enfazla " + digitNum + " basamaklı olabilir");
 			return false;
 		}
 
@@ -100,16 +100,16 @@ public class DMoneyFormattedField extends JTextField {
 			rate++;
 			// System.out.println(nch[digit]);
 			if (nch[digit] < '0' || nch[digit] > '9') {
-				OzPanel.getMessagePane(this)
-						.showInfoPane("Bu alana sadece sayısal değer girebilirsiniz (" + nch[digit]
-								+ " girilemez)");
+				// OzPanel.getMessagePane(this)
+				// 		.showInfoPane("Bu alana sadece sayısal değer girebilirsiniz (" + nch[digit]
+				// 				+ " girilemez)");
 				return false;
 			}
 		}
 
 		if (rate > decimalNum) {
-			OzPanel.getMessagePane(this).showInfoPane(
-					"Bu alanın ondalık kısmı en fazla " + decimalNum + " basamak olabilir");
+			// OzPanel.getMessagePane(this).showInfoPane(
+			// 		"Bu alanın ondalık kısmı en fazla " + decimalNum + " basamak olabilir");
 			return false;
 		}
 

@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.gui.components;
-
-public class OzMigPane {
-}
+//package ozpasyazilim.utils.gui.components;
+//
+//public class OzMigPane {
+//}
