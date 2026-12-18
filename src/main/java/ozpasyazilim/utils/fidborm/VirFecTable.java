@@ -4,10 +4,9 @@ import ozpasyazilim.utils.datatypes.Fkf;
 import ozpasyazilim.utils.table.FiCol;
 
 /**
- * Vir : Virtual
+ * Vir : Virtual or Empty AbsFecTable
  */
 public class VirFecTable extends AbsFecTable {
-
 
 
   @Override

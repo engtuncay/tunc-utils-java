@@ -51,6 +51,10 @@ public abstract class AbsFecTable {
     return getFkfAll();
   }
 
+  public FicList getFclDto() {
+    return null;
+  }
+
   public String getTxTableNameByFec() {
     return qcfTxSqTableNameNtn().getFcTxHeader();
   }

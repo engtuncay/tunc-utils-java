@@ -938,7 +938,7 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
 
     Fdr fdrQuery = FiQugenMs.selAllByOptFclWhere(fiQuery);
 
-    if(!fdrQuery.isTrueBoResult()) return fdrQuery;
+    if (!fdrQuery.isTrueBoResult()) return fdrQuery;
 
     //fiQuery.logQueryAndParams();
 
@@ -970,20 +970,27 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
   }
 
   /**
-   * pq : prepared queries (hazır sorgular)
+   *
+   * Sel Dto Fields sorgusu çalıştırır, optional olarak fclWhere ile where alanları eklenebilir
+   * <p>
+   * au : auto Query Sel Dto (sorgular AbsFecTable kullanılarak otomatik hazırlanır)
+   * <p>
+   * absFecTable1.getFclDto() kullanılırs
    *
    * @return Fdr
    */
-  public Fdr pqSelDtoFkbList(Fkb fkbQuery) {
+  public Fdr auSelDtoFkbList(Fkb fkbQuery, FicList fclWhere) {
 
     FiQuery fiQuery = new FiQuery();
     fiQuery.setFkbParams(fkbQuery);
-    fiQuery.setAbsFecTable(getAbsFecTable());
 
-    //Fdr fdrCountQuery = FiQugenMs.selgenCountQueryByCandId(fiQuery);
+    AbsFecTable absFecTable1 = getAbsFecTable();
+    Fdr fdrQuery = FiQugenMs.selQueryByFicListVb1(absFecTable1.getFclDto(), fclWhere, absFecTable1);
 
-    //fiQuery.logQueryAndParams();
-    return jdSelectLnValBindMap(fiQuery);
+    if (!fdrQuery.isTrueBoResult()) return fdrQuery;
+
+    fiQuery.setTxQuery(fdrQuery.getFdTxVal());
+    return jdSelectAsFkbList(fiQuery);
   }
 
 

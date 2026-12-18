@@ -951,12 +951,12 @@ public class FiString {
   /**
    * {{namedParameter}} ile değerlerini yer değişitirir
    *
-   * @param txTemplate
-   * @param fiKeyBean
-   * @return
+   * @param txTemplate template string
+   * @param fkbParams params
+   * @return String result
    */
-  public static String substitutor(String txTemplate, Fkb fiKeyBean) {
-    StrSubstitutor sub = new StrSubstitutor(fiKeyBean, "{{", "}}");
+  public static String substitutor(String txTemplate, Fkb fkbParams) {
+    StrSubstitutor sub = new StrSubstitutor(fkbParams, "{{", "}}");
     return sub.replace(txTemplate);
   }
 

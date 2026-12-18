@@ -197,6 +197,128 @@ public class FiQugenMs {
   }
 
   /**
+   * vb1 : b sürümününün ilk versiyonu
+   *
+   * @param ficListQuery
+   * @param ficListWhere
+   * @param absFecTable
+   * @return Fdr
+   */
+  public static Fdr selQueryByFicListVb1(FicList ficListQuery, FicList ficListWhere, AbsFecTable absFecTable) {
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+
+    // arguments checks
+    if (ficListQuery == null) ficListQuery = new FicList();
+    if (ficListWhere == null) ficListWhere = new FicList();
+    //if(absFecTable == null) absFecTable = new VirFecTable();
+
+    String txTableName = null;
+
+    if (absFecTable != null) {
+      txTableName = absFecTable.getTxTableNameByFec();
+    }
+
+//    String template = "SELECT {{sfFields}}\n" +
+//      "FROM {{sfTableName}}\n";
+
+    Fks fksTemplate = new Fks();
+    fksTemplate.addFim(FimSno.s1(), FimFcSql.sfFields().getPlahKey());
+    fksTemplate.addFim(FimSno.s2(), FimFcSql.sfTableName().getPlahKey());
+
+    StringSubstitutor sub = new StringSubstitutor(fksTemplate);
+    String template = sub.replace("SELECT ${s1}\n" + //sfFields
+      "FROM ${s2}\n"); // sfTableName
+
+    //Loghelper.get(getClassi()).debug("template:"+template);
+
+    StringBuilder sbTxFields = new StringBuilder();
+    StringBuilder sbTxWhere = new StringBuilder();
+
+    int indexWhereBlock = 0;
+
+    for (FiCol fiCol : ficListQuery) {
+
+      // Loghelper.get(getClassi()).debug("fiCol: " + fiCol.getFcTxFieldName() + " - BoWhereField " + fiCol.getFcBoWhereField());
+
+      if (fiCol.isTableNameCol()) {
+        txTableName = fiCol.getFcTxHeader();
+        continue;
+      }
+
+      if (fiCol.isTransient()) continue;
+
+      if (fiCol.isWhereField() || fiCol.isWhereInField()) {
+        indexWhereBlock++;
+        //Loghelper.get(FiSqlGenMs.class).debug("where field: " + fiCol.getFcTxFieldName());
+        if (fiCol.isWhereInField()) {
+          sbTxWhere.append(FiQugenUtil.formSqlAssignInByFic(fiCol));
+          continue;
+        }
+
+        sbTxWhere.append(FiQugenUtil.formSqlAssignWitAndByFic(fiCol));
+        continue;
+      }
+
+      sbTxFields.append(FiQugenUtil.formSqlFieldWitComma(fiCol.getFcTxFieldName()));
+
+    } //---end for
+
+    for (FiCol fiCol : ficListWhere) {
+      indexWhereBlock++;
+      //Loghelper.get(FiSqlGenMs.class).debug("where field: " + fiCol.getFcTxFieldName());
+      if (fiCol.isWhereInField()) {
+        sbTxWhere.append(FiQugenUtil.formSqlAssignInByFic(fiCol));
+        continue;
+      }
+
+      sbTxWhere.append(FiQugenUtil.formSqlAssignWitAndByFic(fiCol));
+      continue;
+    }
+
+    if (indexWhereBlock > 0) {
+      template += "WHERE {{sfWhere}}";
+      FiString.rtrimSb(sbTxWhere, FiQugenUtil.getTxAnd());
+    }
+
+    FiString.rtrimSb(sbTxFields, FiQugenUtil.getTxComma());
+
+    Fkb fkbParams = new Fkb();
+
+    fkbParams.addFieldBy(FimFcSql.sfTableName(), txTableName);
+    fkbParams.addFieldBy(FimFcSql.sfFields(), sbTxFields.toString());
+    fkbParams.addFieldBy(FimFcSql.sfWhere(), sbTxWhere.toString());
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    Fdr fdrResult = new Fdr();
+
+    if (indexWhereBlock == 0) {
+      Loghelper.get(FiQugenMs.getClassi()).debug("warn:no where fields for select query");
+    }
+
+    if (FiString.isEmptyTrim(txTableName)) {
+      fdrResult.setFdTxVal("no table name");
+      fdrResult.setBoResult(false);
+      fdrResult.setFdTxMessage("no table name");
+      return fdrResult;
+    }
+
+    //SELECT cha_cinsi
+    //FROM CARI_HESAP_HAREKETLERI
+    //WHERE cha_evrakno_seri = @cha_evrakno_seri AND cha_evrakno_sira = @cha_evrakno_sira AND cha_evrak_tip = @cha_evrak_tip
+
+    //fiQuery.setTxQuery(sql);
+    fdrResult.setFdTxVal(sql);
+    fdrResult.setBoResult(true);
+    return fdrResult;
+  }
+
+  public Fdr selDtoByAbsFecTable(AbsFecTable absFecTable, FicList ficListWhereExtra) {
+    return selQueryByFicListVb1(absFecTable.getFclDto(), ficListWhereExtra, absFecTable);
+  }
+
+
+  /**
    * ficListQuery ile select alanları ve where alanlarını belirtilmesi gerekir
    * <p>
    * where alanları ayrıca ficList'e eklenmeli ve boWhereField true olarak işaretlenmeli
