@@ -936,7 +936,9 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
     fiQuery.setFicListWhere(ficListWhere);
     fiQuery.setAbsFecTable(getAbsFecTable());
 
-    FiQugenMs.selAllByOptFclWhere(fiQuery);
+    Fdr fdrQuery = FiQugenMs.selAllByOptFclWhere(fiQuery);
+
+    if(!fdrQuery.isTrueBoResult()) return fdrQuery;
 
     //fiQuery.logQueryAndParams();
 
@@ -964,6 +966,23 @@ public abstract class AbsRepoFkbJdbi extends AbsRepoJdbiCore { //implements IRep
       return fdrCountQuery;
     }
 
+    return jdSelectLnValBindMap(fiQuery);
+  }
+
+  /**
+   * pq : prepared queries (hazır sorgular)
+   *
+   * @return Fdr
+   */
+  public Fdr pqSelDtoFkbList(Fkb fkbQuery) {
+
+    FiQuery fiQuery = new FiQuery();
+    fiQuery.setFkbParams(fkbQuery);
+    fiQuery.setAbsFecTable(getAbsFecTable());
+
+    //Fdr fdrCountQuery = FiQugenMs.selgenCountQueryByCandId(fiQuery);
+
+    //fiQuery.logQueryAndParams();
     return jdSelectLnValBindMap(fiQuery);
   }
 

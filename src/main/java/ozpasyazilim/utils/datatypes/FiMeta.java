@@ -1,5 +1,7 @@
 package ozpasyazilim.utils.datatypes;
 
+import ozpasyazilim.utils.core.FiString;
+
 /**
  * txKey, txValue propertylerine sahip (keyed/named object her property'sine karşılık gelir (key ve değer string)
  * <p>
@@ -8,7 +10,7 @@ package ozpasyazilim.utils.datatypes;
  * toString de txKey'i döner (!!!)
  * <p>
  * equals ise txKey'e göre karşılaştırma yapar.
- *
+ * <p>
  * fimTxKey -> ftTxKey yapıldı
  */
 public class FiMeta {
@@ -163,4 +165,7 @@ public class FiMeta {
     this.ftTxUid = ftTxUid;
   }
 
+  public String getPlahKey() {
+    return "{{" + FiString.orEmpty(getTxKey()) + "}}";
+  }
 }

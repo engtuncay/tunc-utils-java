@@ -83,6 +83,10 @@ public class FxMigPane extends MigPane {
     add(node, "growx,pushx,span");
   }
 
+  public void addGrowXPushX(Node node) {
+    add(node, "growx,pushx");
+  }
+
   public void addGrowXPushXSpan(Node node, String extra) {
     add(node, appendExtra("growx,pushx,span", extra));
   }

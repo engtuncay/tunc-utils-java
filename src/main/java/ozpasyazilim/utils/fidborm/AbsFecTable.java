@@ -10,7 +10,13 @@ import ozpasyazilim.utils.table.FicList;
  */
 public abstract class AbsFecTable {
 
+  // Abstract Methods
+
   public abstract FiCol qcfTxSqTableName();
+
+  public abstract Fkf getFkfAll();
+
+  // Kalıtım için metodlar
 
   /**
    * Primary Key alanlarını döndürür
@@ -31,8 +37,6 @@ public abstract class AbsFecTable {
     return new FicList();
   }
 
-  public abstract Fkf getFkfAll();
-
   public FiCol qcfTxSqTableNameNtn() {
     if (qcfTxSqTableName() == null) {
       return new FiCol();
@@ -47,9 +51,11 @@ public abstract class AbsFecTable {
     return getFkfAll();
   }
 
+  public String getTxTableNameByFec() {
+    return qcfTxSqTableNameNtn().getFcTxHeader();
+  }
 
-  // AbsFicTable için eklendi - sonradan çıkarılacak (2026-11-13)
-
+  //--- AbsFicTable için eklendi - sonradan çıkarılacak (2026-11-13)
   public static String getTxTableName() {
     return "";
   }
@@ -70,7 +76,7 @@ public abstract class AbsFecTable {
     return new FicList();
   }
 
-  public String getTxTableNameByFec() {
-    return qcfTxSqTableNameNtn().getFcTxHeader();
-  }
+  //---end
+
+
 }

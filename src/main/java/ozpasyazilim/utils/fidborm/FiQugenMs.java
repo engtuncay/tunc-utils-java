@@ -1,9 +1,12 @@
 package ozpasyazilim.utils.fidborm;
 
+import org.apache.commons.text.StringSubstitutor;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.Fkf;
+import ozpasyazilim.utils.datatypes.Fks;
+import ozpasyazilim.utils.fimetas.FimSno;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.metadata.fimCodegen.FimFcSql;
 import ozpasyazilim.utils.returntypes.Fdr;
@@ -110,8 +113,18 @@ public class FiQugenMs {
       txTableName = fiQuery.getAbsFecTableNtn().getTxTableNameByFec();
     }
 
-    String template = "SELECT {{sfFields}}\n" +
-      "FROM {{sfTableName}}\n";
+//    String template = "SELECT {{sfFields}}\n" +
+//      "FROM {{sfTableName}}\n";
+
+    Fks fksTemplate = new Fks();
+    fksTemplate.addFim(FimSno.s1(), FimFcSql.sfFields().getPlahKey());
+    fksTemplate.addFim(FimSno.s2(), FimFcSql.sfTableName().getPlahKey());
+
+    StringSubstitutor sub = new StringSubstitutor(fksTemplate);
+    String template = sub.replace("SELECT ${s1}\n" + //sfFields
+      "FROM ${s2}\n"); // sfTableName
+
+    //Loghelper.get(getClassi()).debug("template:"+template);
 
     StringBuilder sbTxFields = new StringBuilder();
     StringBuilder sbTxWhere = new StringBuilder();
@@ -277,9 +290,11 @@ public class FiQugenMs {
   }
 
   /**
-   * fclWhere optional'dır.
-   * <p>
-   * FiQuerydeki FicListWhere tanımlanırsa where blokuna onları ekler.
+   * select * sorgusu oluşturur. where bloku opsiyonel olarak ekler.
+   * <br/>
+   * FiQuerydeki FicListWhere veya FicListQuery'deki alanlardan boWhereFiel true olanlar tanımlanırsa where blokuna onları ekler (optional).
+   * <br/>
+   * selAll -> select *
    *
    * @param fiQuery
    * @return
@@ -294,6 +309,8 @@ public class FiQugenMs {
 
     String template = "SELECT *\n" +
       "FROM {{sfTableName}}\n";
+
+    //StringSubstitutor stringSubstitutor = new StringSubstitutor(fiQuery);
 
     if (fiQuery.getAbsFecTable() != null) {
       txTableName = fiQuery.getAbsFecTable().qcfTxSqTableName().getFcTxHeader();
