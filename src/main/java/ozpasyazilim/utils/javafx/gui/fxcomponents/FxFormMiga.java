@@ -6,7 +6,7 @@ import javafx.scene.control.Label;
 import ozpasyazilim.utils.fiCores.FiBool;
 import ozpasyazilim.utils.fiCores.FiCollection;
 import ozpasyazilim.utils.fiCores.FiString;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.javafx.fxwindow.FiDialogMetaType;
 import ozpasyazilim.utils.javafx.gui.fxTableViewExtra.EnumColNodeType;
 import ozpasyazilim.utils.fiLogs.Loghelper;

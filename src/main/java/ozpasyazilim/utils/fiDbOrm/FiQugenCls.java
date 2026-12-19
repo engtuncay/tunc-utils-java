@@ -3,7 +3,7 @@ package ozpasyazilim.utils.fiDbOrm;
 import org.jdbi.v3.core.Jdbi;
 import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.fiCores.*;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.datatypes.FiListString;
 import ozpasyazilim.utils.entitysql.EntSqlColumn;
 import ozpasyazilim.utils.ficols.FicRfcCoding;

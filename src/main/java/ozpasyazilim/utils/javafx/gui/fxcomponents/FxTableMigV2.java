@@ -5,7 +5,7 @@ import org.tbee.javafx.scene.layout.MigPane;
 import ozpasyazilim.utils.fiCores.FiApp;
 import ozpasyazilim.utils.fiCores.FiCollection;
 import ozpasyazilim.utils.fiCores.FiFile;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.javafx.fxwindow.FxWindowFormCont;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;
 import ozpasyazilim.utils.fiContainers.Fdr;

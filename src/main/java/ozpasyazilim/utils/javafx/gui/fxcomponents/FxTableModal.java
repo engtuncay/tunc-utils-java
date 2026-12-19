@@ -2,7 +2,7 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import javafx.geometry.Pos;
 import ozpasyazilim.utils.fiCores.*;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.table.OzColSummaryType;

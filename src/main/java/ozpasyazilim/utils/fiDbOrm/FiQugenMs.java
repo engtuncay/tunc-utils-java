@@ -3,7 +3,7 @@ package ozpasyazilim.utils.fiDbOrm;
 import org.apache.commons.text.StringSubstitutor;
 import ozpasyazilim.utils.fiCores.FiBool;
 import ozpasyazilim.utils.fiCores.FiString;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.datatypes.Fkf;
 import ozpasyazilim.utils.datatypes.Fks;
 import ozpasyazilim.utils.fimetas.FimSno;

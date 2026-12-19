@@ -7,7 +7,7 @@ import ozpasyazilim.utils.fiCores.FiBool;
 import ozpasyazilim.utils.fiCores.FiCollection;
 import ozpasyazilim.utils.fiCores.FiException;
 import ozpasyazilim.utils.fiCores.FiRunTime;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.datatypes.Fkf;
 import ozpasyazilim.utils.jdbi.FiKeyBeanMapper;

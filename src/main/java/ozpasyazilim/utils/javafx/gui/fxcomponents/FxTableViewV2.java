@@ -18,7 +18,7 @@ import org.tbee.javafx.scene.layout.MigPane;
 import ozpasyazilim.utils.fiFnInterface.TriConsumer;
 import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.fiCores.*;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.datatypes.FiListString;
 import ozpasyazilim.utils.fimetas.FicFtQuery;
 import ozpasyazilim.utils.javafx.gui.components.FxTableCellValueFactoryForFkb;

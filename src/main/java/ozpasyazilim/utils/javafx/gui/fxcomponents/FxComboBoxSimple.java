@@ -6,7 +6,7 @@ import javafx.scene.input.KeyEvent;
 import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.fiCores.FiBool;
 import ozpasyazilim.utils.fiCores.FiString;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemText;
 import ozpasyazilim.utils.fiLogs.Loghelper;

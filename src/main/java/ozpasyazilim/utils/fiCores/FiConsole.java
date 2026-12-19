@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiCores;
 
 import javafx.geometry.Bounds;
 import javafx.geometry.Point2D;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.datatypes.FksList;
 import ozpasyazilim.utils.datatypes.Fks;

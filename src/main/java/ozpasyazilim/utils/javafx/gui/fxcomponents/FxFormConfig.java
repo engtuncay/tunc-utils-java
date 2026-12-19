@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 

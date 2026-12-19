@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiDbOrm;
 
 import ozpasyazilim.utils.fiCores.FiBool;
 import ozpasyazilim.utils.fiCores.FiString;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.util.List;

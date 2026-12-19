@@ -14,7 +14,7 @@ import java.util.Properties;
 
 import com.github.underscore.lodash.U;
 import ozpasyazilim.utils.fiAnnotations.FiDraft;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 
 /**
  * Xml alanlarını okumamızı sağlar ve

@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiCores;
 
 import org.apache.commons.lang3.text.StrSubstitutor;
 import org.w3c.dom.Document;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 
 import java.io.*;
 import java.util.Properties;

@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiDbOrm;
 
 import org.junit.jupiter.api.Test;
 import ozpasyazilim.utils.fiCores.FiConsole;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 
 import java.util.ArrayList;
 import java.util.List;

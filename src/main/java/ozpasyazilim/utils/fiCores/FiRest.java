@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiCores;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.datatypes.Fks;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;

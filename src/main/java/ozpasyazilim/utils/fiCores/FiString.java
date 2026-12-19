@@ -9,7 +9,7 @@ import java.util.regex.Pattern;
 
 import org.apache.commons.lang3.text.StrSubstitutor;
 import ozpasyazilim.utils.fiAnnotations.FiDraft;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 
 public class FiString {

@@ -3,7 +3,7 @@ package ozpasyazilim.utils.fiDbOrm;
 import javafx.beans.property.SimpleStringProperty;
 import javafx.beans.property.StringProperty;
 import ozpasyazilim.utils.fiCores.*;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 
 import java.util.ArrayList;
 import java.util.Collection;

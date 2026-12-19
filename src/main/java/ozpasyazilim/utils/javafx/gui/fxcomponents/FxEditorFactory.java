@@ -12,7 +12,7 @@ import org.apache.commons.beanutils.PropertyUtils;
 import org.reactfx.EventStreams;
 import ozpasyazilim.utils.fiCores.*;
 
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
 import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemText;

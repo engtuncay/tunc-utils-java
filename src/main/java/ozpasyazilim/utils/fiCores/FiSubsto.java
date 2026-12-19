@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiCores;
 
 import org.apache.commons.text.StringSubstitutor;
-import ozpasyazilim.utils.datatypes.Fkb;
+import ozpasyazilim.utils.fiContainers.Fkb;
 
 public class FiSubsto {
 
