@@ -3,7 +3,7 @@ package ozpasyazilim.utils.fidborm;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.datatypes.Fkb;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.table.FiCol;
 
 import java.util.List;

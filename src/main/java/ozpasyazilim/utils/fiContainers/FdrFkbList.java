@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.returntypes;
+package ozpasyazilim.utils.fiContainers;
 
 import ozpasyazilim.utils.core.FiConsole;
 import ozpasyazilim.utils.datatypes.Fkb;

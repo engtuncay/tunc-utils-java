@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.function.Consumer;
 
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.returntypes.FnResultGen;
+import ozpasyazilim.utils.fiContainers.FnResultGen;
 
 public class OzListenerFnr {
 

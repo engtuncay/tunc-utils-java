@@ -8,7 +8,7 @@ import ozpasyazilim.utils.core.FiFile;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.fxwindow.FxWindowFormCont;
 import ozpasyazilim.utils.mvc.IFiModCont;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.windows.FiWinUtils;
 
 public class FxTableMigV2<EntClazz> extends MigPane {

@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.core;
 
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 @FunctionalInterface
 public interface RunnableFdr {

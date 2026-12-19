@@ -12,7 +12,7 @@ import ozpasyazilim.utils.annotations.FiDraft;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.core.FiReflection;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.table.FiCol;
 
 import java.util.*;

@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.core;
 
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 import javax.crypto.*;
 import javax.crypto.spec.IvParameterSpec;

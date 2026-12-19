@@ -27,7 +27,7 @@ import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.mvc.IFiCol;
 import ozpasyazilim.utils.core.FiReflection;
 import ozpasyazilim.utils.mvc.IFxTableSelectionCont;
-import ozpasyazilim.utils.returntypes.FnResult;
+import ozpasyazilim.utils.fiContainers.FnResult;
 import ozpasyazilim.utils.table.OzColSummaryType;
 import ozpasyazilim.utils.table.OzColType;
 

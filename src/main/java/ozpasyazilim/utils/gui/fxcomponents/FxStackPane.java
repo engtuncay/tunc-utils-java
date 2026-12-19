@@ -6,7 +6,7 @@ import javafx.scene.layout.Pane;
 import javafx.scene.layout.StackPane;
 import javafx.stage.Stage;
 import ozpasyazilim.utils.mvc.IFxViewContainer;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 public class FxStackPane extends StackPane implements IFxViewContainer {
 

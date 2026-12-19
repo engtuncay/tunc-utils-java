@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.gui.fxcomponents;
 
 import ozpasyazilim.utils.datatypes.Fkb;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.table.FiCol;
 
 import java.util.ArrayList;

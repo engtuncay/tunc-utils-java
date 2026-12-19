@@ -7,7 +7,7 @@ import ozpasyazilim.utils.datatypes.Fkf;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSql;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.table.FiCol;
 import ozpasyazilim.utils.table.FicList;
 import ozpasyazilim.utils.table.FicUtil;

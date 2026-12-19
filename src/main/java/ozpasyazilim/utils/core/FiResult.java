@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.core;
 
 import ozpasyazilim.utils.gui.fxcomponents.FxDialogShow;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 public class FiResult {
 

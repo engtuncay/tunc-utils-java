@@ -2,7 +2,7 @@ package ozpasyazilim.utils.core;
 
 import ozpasyazilim.utils.datatypes.Fks;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.io.*;
 import java.nio.charset.StandardCharsets;

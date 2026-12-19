@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.gui.fxcomponents;
 
 import ozpasyazilim.utils.core.FiType;
-import ozpasyazilim.utils.returntypes.FiResponse2;
+import ozpasyazilim.utils.fiContainers.FiResponse2;
 
 public class FxDialogHelper {
 

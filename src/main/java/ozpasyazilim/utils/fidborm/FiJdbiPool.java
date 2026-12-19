@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fidborm;
 
 import org.jdbi.v3.core.Jdbi;
 import ozpasyazilim.utils.configmisc.FiConnConfig;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.util.HashMap;
 import java.util.Map;

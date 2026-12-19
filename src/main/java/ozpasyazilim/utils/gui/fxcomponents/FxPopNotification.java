@@ -3,7 +3,7 @@ package ozpasyazilim.utils.gui.fxcomponents;
 import javafx.application.Platform;
 import org.controlsfx.control.Notifications;
 import ozpasyazilim.utils.core.FiType;
-import ozpasyazilim.utils.returntypes.FnResult;
+import ozpasyazilim.utils.fiContainers.FnResult;
 
 /**
  * Use FxDialogShow

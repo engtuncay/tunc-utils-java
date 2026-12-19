@@ -4,7 +4,7 @@ import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.entitysql.EntSqlColumn;
 import org.jdbi.v3.core.Jdbi;
 import ozpasyazilim.utils.fidborm.AbsRepoGenJdbi;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.util.List;
 

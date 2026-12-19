@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.core;
 
 import javafx.scene.Node;
-import ozpasyazilim.utils.returntypes.FnResult;
+import ozpasyazilim.utils.fiContainers.FnResult;
 
 import java.util.Date;
 import java.util.List;

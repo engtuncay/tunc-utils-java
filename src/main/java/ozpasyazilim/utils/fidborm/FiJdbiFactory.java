@@ -6,7 +6,7 @@ import org.jdbi.v3.sqlobject.SqlObjectPlugin;
 import ozpasyazilim.utils.configmisc.FiConnConfig;
 import ozpasyazilim.utils.core.FiException;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 public class FiJdbiFactory {
 

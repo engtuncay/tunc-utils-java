@@ -21,7 +21,7 @@ import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypes;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
 import ozpasyazilim.utils.mvc.IFiCol;
 import ozpasyazilim.utils.core.FiString;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.text.Format;
 import java.util.ArrayList;

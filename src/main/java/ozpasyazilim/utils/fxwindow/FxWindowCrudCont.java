@@ -7,7 +7,7 @@ import ozpasyazilim.utils.gui.fxcomponents.FxFormMig;
 import ozpasyazilim.utils.javafx.FiIconPack;
 import ozpasyazilim.utils.fimetas.MetaCrudConstant;
 import ozpasyazilim.utils.mvc.IFiModCont;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.util.function.Function;
 import java.util.function.Supplier;

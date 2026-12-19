@@ -13,7 +13,7 @@ import ozpasyazilim.utils.fidbanno.*;
 import ozpasyazilim.utils.db.TableScheme;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.repoSql.RepoSqlColumn;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.table.FiCol;
 import ozpasyazilim.utils.table.FicList;
 

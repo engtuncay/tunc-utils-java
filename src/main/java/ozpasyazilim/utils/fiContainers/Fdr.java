@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.returntypes;
+package ozpasyazilim.utils.fiContainers;
 
 import javafx.util.Pair;
 import ozpasyazilim.utils.annotations.FiReview;

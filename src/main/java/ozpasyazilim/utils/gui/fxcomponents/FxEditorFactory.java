@@ -21,7 +21,7 @@ import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypes;
 import ozpasyazilim.utils.mvc.IFiCol;
 import ozpasyazilim.utils.core.FiReflection;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.table.FiCol;
 import ozpasyazilim.utils.table.IFiColHelper;
 import ozpasyazilim.utils.table.OzColType;

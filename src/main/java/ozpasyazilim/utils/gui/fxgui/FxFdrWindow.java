@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.gui.fxgui;
 
 import ozpasyazilim.utils.fxwindow.FxWindowCont;
-import ozpasyazilim.utils.returntypes.Fdr;
+import ozpasyazilim.utils.fiContainers.Fdr;
 
 public class FxFdrWindow extends FxWindowCont {
 

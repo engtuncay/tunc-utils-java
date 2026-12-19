@@ -1,10 +1,10 @@
-package ozpasyazilim.utils.returntypes;
+package ozpasyazilim.utils.fiContainers;
 
 import ozpasyazilim.utils.core.FiType;
 
-public class FiResponse<E> implements IFiResponse<E> {
+public class FiResponse2<E> implements IFiResponse<E> {
 
-	E fiValue;
+	E resValue;
 	Boolean boResult;
 	String txErrorMsgShort;
 	String txErrorMsgDetail;
@@ -12,51 +12,52 @@ public class FiResponse<E> implements IFiResponse<E> {
 	Integer lnIdAffected;
 	Integer lnTotalLength;
 	String message;
-
 	//Object spec1;
+
 	// Deprecated yapılabilir
-	// String resultCode;
-	// Boolean isDone;
-	// Boolean blBatchResult;
+	String resultCode;
+	Boolean isDone;
+	Boolean blBatchResult;
 
-	public FiResponse(Boolean tfResult) {
-		this.boResult = tfResult;
+	public FiResponse2(boolean b) {
+		this.isDone = b;
 	}
 
-	public FiResponse() {
+	public FiResponse2() {
 
 	}
 
-	public FiResponse(Integer rowsAffected) {
+	public FiResponse2(Integer rowsAffected) {
 		if(rowsAffected!=null && rowsAffected>0) this.boResult =true;
 		this.lnRowsAffected= rowsAffected;
 	}
 
-	public static FiResponse build() {
-		return new FiResponse();
+	public static FiResponse2 build() {
+		return new FiResponse2();
 	}
 
 
-	public FiResponse buildResult(Boolean blResult) {
+	public FiResponse2 buildResult(Boolean blResult) {
 		this.boResult = blResult;
 		return this;
 	}
 
-	public FiResponse buildException(Exception e) {
+	public FiResponse2 buildException(Exception e) {
 		this.txErrorMsgShort = e.getMessage();
 		return this;
 	}
 
-	public FiResponse buildMessage(String s) {
+	public FiResponse2 buildMessage(String s) {
 		this.message = s;
 		return this;
 	}
 
-	public void append(FiResponse fiResponse) {
+	public void append(FiResponse2 fiResponse) {
 
 		if(this.boResult ==null && FiType.isTrue(fiResponse.boResult)) this.boResult = fiResponse.boResult;
 
 		if(!fiResponse.boResult) this.boResult =false;
+
 
 		if(FiType.isEmptyWithTrim(fiResponse.getTxErrorMsgShort())) {
 			this.setTxErrorMsgShort(this.txErrorMsgShort + "\n \n" + fiResponse.txErrorMsgShort);
@@ -73,24 +74,48 @@ public class FiResponse<E> implements IFiResponse<E> {
 		this.message = message;
 	}
 
-	public void setMessageAndBoResult(String message,Boolean boResult) {
-		this.message = message;
-		this.boResult = boResult;
-	}
-
 	public void appendMessagedetail(String messagedetailtoAppend) {
 		if (message == null) { message = ""; }
 
 		this.message += messagedetailtoAppend;
 	}
 
+
+	public Boolean getIsDone() {
+		return isDone;
+	}
+
+	public void setIsDone(Boolean isDone) {
+		this.isDone = isDone;
+	}
+
+	public String getResultCode() {
+		return resultCode;
+	}
+
+	public void setResultCode(String resultCode) {
+		this.resultCode = resultCode;
+	}
+
 	public E getResValue() {
-		return fiValue;
+		return resValue;
 	}
 
 	public void setResValue(E resValue) {
-		this.fiValue = resValue;
+		this.resValue = resValue;
 	}
+
+	public Boolean getBlBatchResult() {
+		return blBatchResult;
+	}
+
+	public void setBlBatchResult(Boolean blBatchResult) {
+		this.blBatchResult = blBatchResult;
+	}
+
+	public Boolean getDone() {return isDone;}
+
+	public void setDone(Boolean done) {isDone = done;}
 
 	public Boolean getBoResult() {return boResult;}
 
@@ -135,8 +160,4 @@ public class FiResponse<E> implements IFiResponse<E> {
 	}
 
 
-	public FiResponse buildBoResult(Boolean b) {
-		this.boResult = b;
-		return this;
-	}
 }

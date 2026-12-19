@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.FiFnInterface;
+package ozpasyazilim.utils.fiFnInterface;
 
 @FunctionalInterface
 public interface TriConsumer<A, B, C> {
