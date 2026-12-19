@@ -23,7 +23,7 @@ import org.apache.poi.ss.util.CellRangeAddress;
 import org.apache.poi.ss.util.RegionUtil;
 import org.apache.poi.xssf.usermodel.*;
 import ozpasyazilim.utils.fiContainers.Fkb;
-import ozpasyazilim.utils.datatypes.FkbList;
+import ozpasyazilim.utils.fiContainers.FkbList;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;

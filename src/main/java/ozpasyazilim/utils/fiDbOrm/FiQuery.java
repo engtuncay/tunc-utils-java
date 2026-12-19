@@ -2,9 +2,10 @@ package ozpasyazilim.utils.fiDbOrm;
 
 import javafx.beans.property.BooleanProperty;
 import javafx.beans.property.SimpleBooleanProperty;
+import ozpasyazilim.utils.fiContainers.Fkf;
 import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.fiContainers.Fkb;
-import ozpasyazilim.utils.datatypes.Fkf;
+
 import ozpasyazilim.utils.fiLogs.Loghelper;
 
 import java.util.*;

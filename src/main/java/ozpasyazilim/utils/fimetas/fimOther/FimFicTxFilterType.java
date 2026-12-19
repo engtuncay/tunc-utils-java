@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fimetas.fimOther;
 
-import ozpasyazilim.utils.datatypes.FiMeta;
+import ozpasyazilim.utils.fiContainers.FiMeta;
 
 public class FimFicTxFilterType {
 

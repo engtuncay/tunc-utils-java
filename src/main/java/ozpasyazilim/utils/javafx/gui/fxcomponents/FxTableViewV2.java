@@ -15,11 +15,12 @@ import javafx.scene.input.*;
 import javafx.scene.text.TextAlignment;
 import org.apache.commons.beanutils.PropertyUtils;
 import org.tbee.javafx.scene.layout.MigPane;
+import ozpasyazilim.utils.fiContainers.FiListString;
 import ozpasyazilim.utils.fiFnInterface.TriConsumer;
 import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.fiContainers.Fkb;
-import ozpasyazilim.utils.datatypes.FiListString;
+
 import ozpasyazilim.utils.fimetas.FicFtQuery;
 import ozpasyazilim.utils.javafx.gui.components.FxTableCellValueFactoryForFkb;
 import ozpasyazilim.utils.javafx.gui.fxTableViewExtra.NestedPropertyValueFactory;

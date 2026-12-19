@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.ficols;
 
-import ozpasyazilim.utils.datatypes.FiMeta;
+import ozpasyazilim.utils.fiContainers.FiMeta;
 
 // Codegen v0.3
 public class FimFiCol {

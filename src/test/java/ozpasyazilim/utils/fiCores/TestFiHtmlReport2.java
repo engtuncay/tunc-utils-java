@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiCores;
 
 import org.junit.jupiter.api.Test;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
-import ozpasyazilim.utils.datatypes.PersonEntityTest;
+import ozpasyazilim.utils.fiContainers.PersonEntityTest;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 

@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiContainers;
 
 import ozpasyazilim.utils.fiCores.FiConsole;
 import ozpasyazilim.utils.fiContainers.Fkb;
-import ozpasyazilim.utils.datatypes.FkbList;
+import ozpasyazilim.utils.fiContainers.FkbList;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiLogs.FiMetaLogType;
 

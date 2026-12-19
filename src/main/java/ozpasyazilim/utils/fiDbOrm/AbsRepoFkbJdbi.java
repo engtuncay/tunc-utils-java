@@ -3,13 +3,14 @@ package ozpasyazilim.utils.fiDbOrm;
 import org.jdbi.v3.core.Handle;
 import org.jdbi.v3.core.Jdbi;
 import org.jdbi.v3.core.statement.Query;
+import ozpasyazilim.utils.fiContainers.FkbList;
 import ozpasyazilim.utils.fiCores.FiBool;
 import ozpasyazilim.utils.fiCores.FiCollection;
 import ozpasyazilim.utils.fiCores.FiException;
 import ozpasyazilim.utils.fiCores.FiRunTime;
 import ozpasyazilim.utils.fiContainers.Fkb;
-import ozpasyazilim.utils.datatypes.FkbList;
-import ozpasyazilim.utils.datatypes.Fkf;
+
+import ozpasyazilim.utils.fiContainers.Fkf;
 import ozpasyazilim.utils.jdbi.FiKeyBeanMapper;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;

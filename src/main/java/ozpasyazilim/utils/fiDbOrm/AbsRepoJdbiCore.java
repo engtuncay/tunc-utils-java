@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiDbOrm;
 
 import org.jdbi.v3.core.Jdbi;
-import ozpasyazilim.utils.datatypes.Fkf;
+import ozpasyazilim.utils.fiContainers.Fkf;
 
 /**
  * Repolarda genel olması istenen alanlar ve metodlar

@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiContainers;
 
-import ozpasyazilim.utils.datatypes.EmDataType;
-import ozpasyazilim.utils.datatypes.EnmColAlign;
+import ozpasyazilim.utils.fiContainers.EmDataType;
+import ozpasyazilim.utils.fiContainers.EnmColAlign;
 
 public class OzTableColumn {
 

@@ -1,6 +1,7 @@
 package ozpasyazilim.utils.entitysql;
 
-import ozpasyazilim.utils.datatypes.FiMetaKey;
+
+import ozpasyazilim.utils.fiContainers.FiMetaKey;
 
 public class TutMetaEntSqlColTxKeyTypes {
 

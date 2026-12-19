@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fimetas.fimCodegen;
 
 // Java FiMeta Class Generation - v0.4
 
-import ozpasyazilim.utils.datatypes.FiMeta;
+import ozpasyazilim.utils.fiContainers.FiMeta;
 
 /**
  * sf: sql-field (sql-meta)

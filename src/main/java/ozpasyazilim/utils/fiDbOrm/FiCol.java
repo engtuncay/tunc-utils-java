@@ -10,8 +10,9 @@ import javafx.scene.control.TableColumn;
 import javafx.scene.control.TreeTableColumn;
 import javafx.scene.input.KeyEvent;
 import org.reactfx.util.TriConsumer;
+import ozpasyazilim.utils.fiContainers.FiMeta;
 import ozpasyazilim.utils.fiCores.FiBool;
-import ozpasyazilim.utils.datatypes.FiMeta;
+
 import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.fidbanno.FiTable;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypes;

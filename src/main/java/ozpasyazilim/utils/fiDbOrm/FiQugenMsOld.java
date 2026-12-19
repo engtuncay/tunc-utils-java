@@ -3,7 +3,7 @@ package ozpasyazilim.utils.fiDbOrm;
 import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.fiContainers.Fkb;
 //import ozpasyazilim.utils.ficRfcCoding;
-import ozpasyazilim.utils.datatypes.Fkf;
+import ozpasyazilim.utils.fiContainers.Fkf;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSql;

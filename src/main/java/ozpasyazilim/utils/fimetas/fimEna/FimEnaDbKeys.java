@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fimetas.fimEna;// Java FiMeta Class Generation - v0.4
 
-import ozpasyazilim.utils.datatypes.FiMeta;
+import ozpasyazilim.utils.fiContainers.FiMeta;
 
 public class FimEnaDbKeys {
 

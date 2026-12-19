@@ -3,7 +3,7 @@ package ozpasyazilim.utils.fiCores;
 import org.apache.commons.beanutils.PropertyUtils;
 import org.springframework.util.ReflectionUtils;
 import ozpasyazilim.utils.fiContainers.Fkb;
-import ozpasyazilim.utils.datatypes.PersonEntityTest;
+import ozpasyazilim.utils.fiContainers.PersonEntityTest;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiDbOrm.FiField;

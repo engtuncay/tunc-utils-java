@@ -3,9 +3,9 @@ package ozpasyazilim.utils.fiCores;
 import javafx.geometry.Bounds;
 import javafx.geometry.Point2D;
 import ozpasyazilim.utils.fiContainers.Fkb;
-import ozpasyazilim.utils.datatypes.FkbList;
-import ozpasyazilim.utils.datatypes.FksList;
-import ozpasyazilim.utils.datatypes.Fks;
+import ozpasyazilim.utils.fiContainers.FkbList;
+import ozpasyazilim.utils.fiContainers.FksList;
+import ozpasyazilim.utils.fiContainers.Fks;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 

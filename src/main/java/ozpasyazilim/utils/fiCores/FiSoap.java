@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiCores;
 
-import ozpasyazilim.utils.datatypes.Fks;
+import ozpasyazilim.utils.fiContainers.Fks;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 

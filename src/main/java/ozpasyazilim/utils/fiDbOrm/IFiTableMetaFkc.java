@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiDbOrm;
 
-import ozpasyazilim.utils.datatypes.FkbList;
+import ozpasyazilim.utils.fiContainers.FkbList;
 
 public interface IFiTableMetaFkc {
 

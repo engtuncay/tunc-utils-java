@@ -4,7 +4,7 @@ package ozpasyazilim.utils.fimetas;
 
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.fiDbOrm.FicList;
-import ozpasyazilim.utils.datatypes.Fkf;
+import ozpasyazilim.utils.fiContainers.Fkf;
 import ozpasyazilim.utils.fiDbOrm.AbsFicTable;
 
 public class FicFtQuery extends AbsFicTable {

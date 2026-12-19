@@ -4,7 +4,7 @@ import org.jdbi.v3.core.Jdbi;
 import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.fiContainers.Fkb;
-import ozpasyazilim.utils.datatypes.FiListString;
+import ozpasyazilim.utils.fiContainers.FiListString;
 import ozpasyazilim.utils.entitysql.EntSqlColumn;
 import ozpasyazilim.utils.ficols.FicRfcCoding;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxEditorFactory;

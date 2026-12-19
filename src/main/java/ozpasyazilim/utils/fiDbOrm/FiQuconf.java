@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiDbOrm;
 
-import ozpasyazilim.utils.datatypes.Fkf;
+import ozpasyazilim.utils.fiContainers.Fkf;
 
 /**
  * {@link FiQuconf} : Fi-Query-Config : (For Query Generation)

@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiDbOrm;
 
-import ozpasyazilim.utils.datatypes.FiMetaKey;
+import ozpasyazilim.utils.fiContainers.FiMetaKey;
 
 public class MetaQueryTypes {
 

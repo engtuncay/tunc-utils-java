@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiDbOrm;
 
-import ozpasyazilim.utils.datatypes.Fkf;
+import ozpasyazilim.utils.fiContainers.Fkf;
 
 /**
  * Vir : Virtual or Empty AbsFecTable

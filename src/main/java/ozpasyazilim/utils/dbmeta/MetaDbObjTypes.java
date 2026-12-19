@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.dbmeta;
 
-import ozpasyazilim.utils.datatypes.FiMeta;
-import ozpasyazilim.utils.datatypes.FiMetaKey;
+import ozpasyazilim.utils.fiContainers.FiMeta;
+import ozpasyazilim.utils.fiContainers.FiMetaKey;
 
 public class MetaDbObjTypes {
 

@@ -4,7 +4,7 @@ import javafx.beans.property.ObjectProperty;
 import javafx.beans.property.SimpleStringProperty;
 import javafx.beans.property.StringProperty;
 import javafx.scene.control.RadioButton;
-import ozpasyazilim.utils.datatypes.FiMeta;
+import ozpasyazilim.utils.fiContainers.FiMeta;
 
 public class FxRadio extends RadioButton {
 
