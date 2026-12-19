@@ -8,8 +8,8 @@
 //import javax.swing.table.AbstractTableModel;
 //
 //import ozpasyazilim.utils.datacontainers.OzTableColumn;
-//import ozpasyazilim.utils.functions.FourConsumer;
-//import ozpasyazilim.utils.functions.TriFunction;
+//import ozpasyazilim.utils.fiFnInterface.FourConsumer;
+//import ozpasyazilim.utils.fiFnInterface.TriFunction;
 //import ozpasyazilim.utils.table.TableColStructure2;
 //
 //

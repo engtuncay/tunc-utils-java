@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.functions;
+package ozpasyazilim.utils.fiFnInterface;
 
 @FunctionalInterface
 public interface FourConsumer<A, B, C, D> {

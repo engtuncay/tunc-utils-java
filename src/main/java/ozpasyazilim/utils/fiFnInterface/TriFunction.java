@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.functions;
+package ozpasyazilim.utils.fiFnInterface;
 
 import java.util.Objects;
 import java.util.function.Function;
