@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiContainers;
 
-import ozpasyazilim.utils.core.FiType;
+import ozpasyazilim.utils.fiCores.FiType;
 
 public class FiResponse<E> implements IFiResponse<E> {
 

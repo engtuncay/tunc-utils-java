@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 
 /**
  * Db Data ile ilgili işlemler

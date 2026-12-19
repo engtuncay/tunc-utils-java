@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiDbOrm;
 
-import ozpasyazilim.utils.core.*;
+import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.datatypes.Fkb;
 //import ozpasyazilim.utils.ficRfcCoding;
 import ozpasyazilim.utils.datatypes.Fkf;

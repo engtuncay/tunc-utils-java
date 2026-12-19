@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.javafx.fxwindow;
 
 import javafx.scene.Node;
-import ozpasyazilim.utils.core.FiBool;
+import ozpasyazilim.utils.fiCores.FiBool;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxMigHp;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxMigPaneView;

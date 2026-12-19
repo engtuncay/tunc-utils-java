@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiContainers;
 
 import com.google.common.base.Optional;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 
 import java.util.ArrayList;
 import java.util.Collection;

@@ -6,7 +6,7 @@ import javafx.scene.control.Separator;
 import net.miginfocom.layout.AC;
 import net.miginfocom.layout.LC;
 import org.tbee.javafx.scene.layout.MigPane;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 
 /**
  * Constraint Abbr.

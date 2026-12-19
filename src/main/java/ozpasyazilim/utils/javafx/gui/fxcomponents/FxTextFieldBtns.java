@@ -4,7 +4,7 @@ import javafx.beans.property.StringProperty;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
 import ozpasyazilim.utils.fiAnnotations.FiDraft;
-import ozpasyazilim.utils.core.FiBool;
+import ozpasyazilim.utils.fiCores.FiBool;
 import ozpasyazilim.utils.javafx.FiFxNode;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 

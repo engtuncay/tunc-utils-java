@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiDbOrm;
 
-import ozpasyazilim.utils.core.FiBool;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiBool;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxTreeTableCol;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 

@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
-import ozpasyazilim.utils.core.FiType;
+import ozpasyazilim.utils.fiCores.FiType;
 import ozpasyazilim.utils.fiContainers.FiResponse2;
 
 public class FxDialogHelper {

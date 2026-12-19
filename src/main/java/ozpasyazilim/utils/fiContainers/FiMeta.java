@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiContainers;
 
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 
 /**
  * txKey, txValue propertylerine sahip (keyed/named object her property'sine karşılık gelir (key ve değer string)

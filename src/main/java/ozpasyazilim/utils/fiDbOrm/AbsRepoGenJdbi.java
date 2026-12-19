@@ -4,14 +4,14 @@ import org.jdbi.v3.core.Handle;
 import org.jdbi.v3.core.Jdbi;
 import org.jdbi.v3.core.result.ResultBearing;
 import org.reactfx.util.TriConsumer;
-import ozpasyazilim.utils.core.FiException;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiException;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiAnnotations.FiDraft;
-import ozpasyazilim.utils.core.FiBool;
+import ozpasyazilim.utils.fiCores.FiBool;
 import ozpasyazilim.utils.fiLogs.Loghelper;
-import ozpasyazilim.utils.core.FiReflection;
+import ozpasyazilim.utils.fiCores.FiReflection;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.util.*;
@@ -19,7 +19,7 @@ import java.util.function.BiConsumer;
 import java.util.function.BiFunction;
 import java.util.function.Function;
 
-import static ozpasyazilim.utils.core.FiStFormat.*;
+import static ozpasyazilim.utils.fiCores.FiStFormat.*;
 
 /**
  * Abs Repo Generic Jdbi (with EntClazz Generic)

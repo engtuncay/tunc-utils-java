@@ -2,7 +2,7 @@
 package ozpasyazilim.utils.fiContainers;
 
 import javafx.beans.property.StringProperty;
-import ozpasyazilim.utils.core.*;
+import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.ficols.FimFiCol;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
 import ozpasyazilim.utils.fiDbOrm.FiField;

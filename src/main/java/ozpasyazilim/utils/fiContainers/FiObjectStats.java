@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiContainers;
 
-import ozpasyazilim.utils.core.FiNumber;
+import ozpasyazilim.utils.fiCores.FiNumber;
 
 import java.util.ArrayList;
 import java.util.List;

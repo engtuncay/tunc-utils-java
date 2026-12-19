@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiEntities;
 
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 
 import javax.persistence.Column;
 import javax.persistence.Transient;

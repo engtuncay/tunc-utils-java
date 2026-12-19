@@ -5,8 +5,8 @@ import javafx.scene.Node;
 import javafx.scene.layout.Pane;
 import javafx.stage.Modality;
 import javafx.stage.Stage;
-import ozpasyazilim.utils.core.FiBool;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiBool;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;
 
 /**

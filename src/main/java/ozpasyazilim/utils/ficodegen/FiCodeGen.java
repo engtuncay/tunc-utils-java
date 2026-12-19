@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.ficodegen;
 
 import org.jdbi.v3.core.Jdbi;
-import ozpasyazilim.utils.core.*;
+import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.fidbanno.FiIdGenerationType;
 import ozpasyazilim.utils.fidbanno.FiTable;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;

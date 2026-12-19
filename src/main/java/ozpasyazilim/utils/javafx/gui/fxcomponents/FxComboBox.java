@@ -15,8 +15,8 @@ import javafx.scene.control.Tooltip;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
 import javafx.stage.Window;
-import ozpasyazilim.utils.core.FiBool;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiBool;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemObj;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemText;
 

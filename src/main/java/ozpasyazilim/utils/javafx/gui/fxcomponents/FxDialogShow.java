@@ -14,7 +14,7 @@ import javafx.stage.Window;
 import javafx.util.Pair;
 import org.controlsfx.control.Notifications;
 import org.tbee.javafx.scene.layout.MigPane;
-import ozpasyazilim.utils.core.*;
+import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.fiDbOrm.MetaQueryTypes;
 import ozpasyazilim.utils.javafx.gui.fxgui.FxFdrWindow;
 import ozpasyazilim.utils.javafx.mvc.IFxViewContainer;

@@ -4,7 +4,7 @@ import javafx.event.ActionEvent;
 import javafx.event.EventHandler;
 import javafx.scene.Node;
 import javafx.scene.control.MenuItem;
-import ozpasyazilim.utils.core.FiThread;
+import ozpasyazilim.utils.fiCores.FiThread;
 
 public class FxMenuItem extends MenuItem implements IFxSecureNode {
 

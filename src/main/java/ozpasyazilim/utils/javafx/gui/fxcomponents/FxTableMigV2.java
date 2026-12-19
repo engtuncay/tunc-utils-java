@@ -2,9 +2,9 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import de.jensd.fx.glyphs.icons525.Icons525;
 import org.tbee.javafx.scene.layout.MigPane;
-import ozpasyazilim.utils.core.FiApp;
-import ozpasyazilim.utils.core.FiCollection;
-import ozpasyazilim.utils.core.FiFile;
+import ozpasyazilim.utils.fiCores.FiApp;
+import ozpasyazilim.utils.fiCores.FiCollection;
+import ozpasyazilim.utils.fiCores.FiFile;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.javafx.fxwindow.FxWindowFormCont;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;

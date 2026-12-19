@@ -1,10 +1,10 @@
 package ozpasyazilim.utils.fiDbOrm;
 
-import ozpasyazilim.utils.core.FiBool;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiBool;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.fidbanno.*;
 import ozpasyazilim.utils.fiLogs.Loghelper;
-import ozpasyazilim.utils.core.FiReflection;
+import ozpasyazilim.utils.fiCores.FiReflection;
 
 import javax.persistence.Column;
 import javax.persistence.Id;

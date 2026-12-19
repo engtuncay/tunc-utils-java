@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiDbOrm;
 
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.fidbanno.FiCollation;
 import ozpasyazilim.utils.fidbanno.FiSqlDateTypes;
 import ozpasyazilim.utils.fidbanno.FiIdGenerationType;

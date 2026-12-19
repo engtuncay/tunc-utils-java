@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import javafx.collections.ObservableList;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemGen;
 
 import java.util.List;

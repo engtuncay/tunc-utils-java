@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypesSpec;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.fiDbOrm.OzColType;

@@ -9,8 +9,8 @@ import javafx.geometry.Pos;
 import javafx.scene.control.Button;
 import javafx.scene.control.Tooltip;
 import org.kordamp.ikonli.javafx.FontIcon;
-import ozpasyazilim.utils.core.FiObserver;
-import ozpasyazilim.utils.core.FiThread;
+import ozpasyazilim.utils.fiCores.FiObserver;
+import ozpasyazilim.utils.fiCores.FiThread;
 import ozpasyazilim.utils.security.SecurityRight;
 
 import java.util.ArrayList;

@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiContainers;
 
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 
 /**
  * String Key ve TxLabel tutan Meta Bilgileri Saklamak için yazıldı.

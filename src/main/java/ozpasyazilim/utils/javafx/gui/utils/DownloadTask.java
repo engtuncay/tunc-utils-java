@@ -7,8 +7,8 @@ import java.io.InputStream;
 import javax.swing.JOptionPane;
 import javax.swing.SwingWorker;
 
-import ozpasyazilim.utils.core.FTPException;
-import ozpasyazilim.utils.core.FTPUtility;
+import ozpasyazilim.utils.fiCores.FTPException;
+import ozpasyazilim.utils.fiCores.FTPUtility;
 
 /**
  * Execute file download in a background thread and update the progress.

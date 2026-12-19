@@ -2,7 +2,7 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import javafx.application.Platform;
 import org.controlsfx.control.Notifications;
-import ozpasyazilim.utils.core.FiType;
+import ozpasyazilim.utils.fiCores.FiType;
 import ozpasyazilim.utils.fiContainers.FnResult;
 
 /**

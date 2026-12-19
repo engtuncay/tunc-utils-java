@@ -2,7 +2,7 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import javafx.scene.control.DatePicker;
 import javafx.util.StringConverter;
-import ozpasyazilim.utils.core.FiDate;
+import ozpasyazilim.utils.fiCores.FiDate;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;

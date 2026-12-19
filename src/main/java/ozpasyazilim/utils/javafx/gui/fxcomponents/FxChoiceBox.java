@@ -12,8 +12,8 @@ import javafx.scene.control.Tooltip;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
 import javafx.stage.Window;
-import ozpasyazilim.utils.core.FiRegExp;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiRegExp;
+import ozpasyazilim.utils.fiCores.FiString;
 
 import java.util.ArrayList;
 import java.util.Collection;

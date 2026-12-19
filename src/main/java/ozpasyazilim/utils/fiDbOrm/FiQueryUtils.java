@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiDbOrm;
 
 import javafx.beans.property.SimpleStringProperty;
 import javafx.beans.property.StringProperty;
-import ozpasyazilim.utils.core.*;
+import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.datatypes.Fkb;
 
 import java.util.ArrayList;

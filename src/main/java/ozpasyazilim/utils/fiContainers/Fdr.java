@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiContainers;
 
 import javafx.util.Pair;
 import ozpasyazilim.utils.fiAnnotations.FiReview;
-import ozpasyazilim.utils.core.*;
+import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.datatypes.Fks;

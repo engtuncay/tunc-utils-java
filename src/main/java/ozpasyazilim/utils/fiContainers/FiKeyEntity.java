@@ -1,7 +1,7 @@
 
 package ozpasyazilim.utils.fiContainers;
 
-import ozpasyazilim.utils.core.*;
+import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
 import ozpasyazilim.utils.fiDbOrm.FiQueryUtils;

@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiContainers;
 
-import ozpasyazilim.utils.core.*;
+import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.ficols.FimFiCol;
 import ozpasyazilim.utils.fiDbOrm.IFiTableMeta;
 import ozpasyazilim.utils.fiLogs.Loghelper;

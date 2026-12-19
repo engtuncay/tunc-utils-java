@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiLogs;
 
 import javafx.beans.property.SimpleStringProperty;
 import javafx.beans.property.StringProperty;
-import ozpasyazilim.utils.core.FiException;
+import ozpasyazilim.utils.fiCores.FiException;
 
 // comment
 public class LogListener {

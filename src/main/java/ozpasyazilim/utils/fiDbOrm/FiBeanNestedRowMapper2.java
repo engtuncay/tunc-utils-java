@@ -4,7 +4,7 @@ import org.apache.commons.beanutils.PropertyUtils;
 import org.jdbi.v3.core.mapper.RowMapper;
 import org.jdbi.v3.core.statement.StatementContext;
 import ozpasyazilim.utils.fiAnnotations.FiDraft;
-import ozpasyazilim.utils.core.FiReflection;
+import ozpasyazilim.utils.fiCores.FiReflection;
 
 import java.lang.reflect.InvocationTargetException;
 import java.math.BigDecimal;

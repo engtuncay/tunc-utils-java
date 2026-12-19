@@ -10,8 +10,8 @@ import javafx.scene.control.TextField;
 import javafx.scene.control.TextFormatter;
 import javafx.util.converter.DateTimeStringConverter;
 import javafx.util.converter.IntegerStringConverter;
-import ozpasyazilim.utils.core.FiException;
-import ozpasyazilim.utils.core.FiNumber;
+import ozpasyazilim.utils.fiCores.FiException;
+import ozpasyazilim.utils.fiCores.FiNumber;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 

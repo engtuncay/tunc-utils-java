@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiDbOrm;
 
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
-import ozpasyazilim.utils.core.FiCollection;
+import ozpasyazilim.utils.fiCores.FiCollection;
 
 import java.util.List;
 

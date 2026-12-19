@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiContainers;
 
-import ozpasyazilim.utils.core.FiCollection;
+import ozpasyazilim.utils.fiCores.FiCollection;
 
 import java.util.ArrayList;
 import java.util.HashMap;

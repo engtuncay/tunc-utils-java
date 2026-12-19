@@ -10,7 +10,7 @@ import javafx.scene.control.TextField;
 import javafx.scene.input.KeyEvent;
 import org.apache.commons.beanutils.PropertyUtils;
 import org.reactfx.EventStreams;
-import ozpasyazilim.utils.core.*;
+import ozpasyazilim.utils.fiCores.*;
 
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
@@ -20,7 +20,7 @@ import ozpasyazilim.utils.javafx.gui.components.ComboItemObj;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypes;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
-import ozpasyazilim.utils.core.FiReflection;
+import ozpasyazilim.utils.fiCores.FiReflection;
 import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.fiDbOrm.IFiColHelper;

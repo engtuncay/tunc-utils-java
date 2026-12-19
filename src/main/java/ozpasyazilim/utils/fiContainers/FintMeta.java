@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiContainers;
 
 import ozpasyazilim.utils.fiAnnotations.FiExpiremental;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 
 /**
  *

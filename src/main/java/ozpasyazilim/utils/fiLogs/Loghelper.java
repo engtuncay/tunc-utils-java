@@ -4,8 +4,8 @@ import ch.qos.logback.classic.LoggerContext;
 import ch.qos.logback.classic.joran.JoranConfigurator;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import ozpasyazilim.utils.core.FiBool;
-import ozpasyazilim.utils.core.FiException;
+import ozpasyazilim.utils.fiCores.FiBool;
+import ozpasyazilim.utils.fiCores.FiException;
 
 import java.io.File;
 

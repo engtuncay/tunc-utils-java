@@ -3,8 +3,8 @@ package ozpasyazilim.utils.javafx.fxwindow;
 import javafx.collections.transformation.FilteredList;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
-import ozpasyazilim.utils.core.FiCollection;
-import ozpasyazilim.utils.core.FiReflection;
+import ozpasyazilim.utils.fiCores.FiCollection;
+import ozpasyazilim.utils.fiCores.FiReflection;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
 

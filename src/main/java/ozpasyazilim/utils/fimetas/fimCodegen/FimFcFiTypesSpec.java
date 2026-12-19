@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fimetas.fimCodegen;
 
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiString;
 
 /**
  * {@link FimFcFiTypes} için yardımcı metodlar

@@ -2,15 +2,15 @@ package ozpasyazilim.utils.fiDbOrm;
 
 import org.jdbi.v3.core.Handle;
 import org.jdbi.v3.core.Jdbi;
-import ozpasyazilim.utils.core.FiException;
-import ozpasyazilim.utils.core.FiString;
+import ozpasyazilim.utils.fiCores.FiException;
+import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.util.*;
 
-import static ozpasyazilim.utils.core.FiStFormat.*;
+import static ozpasyazilim.utils.fiCores.FiStFormat.*;
 
 /**
  * Raw means - Raw usage , Not Generic
