@@ -20,6 +20,7 @@ import ozpasyazilim.utils.annotations.FiDraft;
 import ozpasyazilim.utils.core.*;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FiListString;
+import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.fimetas.FicFtQuery;
 import ozpasyazilim.utils.gui.components.FxTableCellValueFactoryForFkb;
 import ozpasyazilim.utils.gui.fxTableViewExtra.NestedPropertyValueFactory;
@@ -1228,11 +1229,14 @@ public class FxTableViewV2<EntClazz> extends TableView<EntClazz> implements IFxC
     }
 
     List finalListTable = listData;
+
     Platform.runLater(() -> {
       setItemsAsFilteredList(finalListTable);
     });
 
   }
+
+
 
 
   /**
