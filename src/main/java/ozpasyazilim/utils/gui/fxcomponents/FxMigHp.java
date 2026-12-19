@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.gui.fxcomponents;
 
 import ozpasyazilim.utils.core.FiString;
-import ozpasyazilim.utils.metadata.fimCodegen.FimFcFiTypesSpec;
+import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypesSpec;
 import ozpasyazilim.utils.table.FiCol;
 import ozpasyazilim.utils.table.OzColType;
 

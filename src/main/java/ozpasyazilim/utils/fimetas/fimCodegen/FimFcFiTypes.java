@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.metadata.fimCodegen;
+package ozpasyazilim.utils.fimetas.fimCodegen;
 
 // Java FiMeta Class Generation - v0.4
 

@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.metadata.fimEna;// Java FiMeta Class Generation - v0.4
+package ozpasyazilim.utils.fimetas.fimEna;// Java FiMeta Class Generation - v0.4
 
 import ozpasyazilim.utils.datatypes.FiMeta;
 

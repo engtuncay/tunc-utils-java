@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.metadata.metaOther;
+package ozpasyazilim.utils.fimetas;
 
 import ozpasyazilim.utils.datatypes.FiMeta;
 

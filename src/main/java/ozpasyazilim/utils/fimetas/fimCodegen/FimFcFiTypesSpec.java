@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.metadata.fimCodegen;
+package ozpasyazilim.utils.fimetas.fimCodegen;
 
 import ozpasyazilim.utils.core.FiString;
 

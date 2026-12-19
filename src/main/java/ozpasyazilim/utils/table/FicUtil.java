@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.table;
 
-import ozpasyazilim.utils.metadata.fimCodegen.FimFcIdTypes;
-import ozpasyazilim.utils.metadata.fimCodegen.FimFcSpecFields;
+import ozpasyazilim.utils.fimetas.fimCodegen.FimFcIdTypes;
+import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
 
 public class FicUtil {
 
