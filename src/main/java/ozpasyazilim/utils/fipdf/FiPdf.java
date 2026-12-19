@@ -4,7 +4,7 @@ import org.apache.pdfbox.io.MemoryUsageSetting;
 import org.apache.pdfbox.multipdf.PDFMergerUtility;
 import ozpasyazilim.utils.core.FiCollection;
 import ozpasyazilim.utils.core.FiException;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.io.File;

@@ -25,7 +25,7 @@ import org.apache.poi.xssf.usermodel.*;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 import ozpasyazilim.utils.table.TableStyleConst;

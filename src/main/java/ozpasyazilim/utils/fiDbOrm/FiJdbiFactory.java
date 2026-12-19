@@ -5,7 +5,7 @@ import org.jdbi.v3.core.statement.SqlStatements;
 import org.jdbi.v3.sqlobject.SqlObjectPlugin;
 import ozpasyazilim.utils.configmisc.FiConnConfig;
 import ozpasyazilim.utils.core.FiException;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 public class FiJdbiFactory {

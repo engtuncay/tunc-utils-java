@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.core;
 
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;

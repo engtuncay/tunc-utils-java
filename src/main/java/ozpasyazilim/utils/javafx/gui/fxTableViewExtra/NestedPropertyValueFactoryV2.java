@@ -5,7 +5,7 @@ import javafx.beans.value.ObservableValue;
 import javafx.scene.control.TableColumn;
 import javafx.util.Callback;
 import org.apache.commons.beanutils.PropertyUtils;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 
 public class NestedPropertyValueFactoryV2<S,T> implements
         Callback<TableColumn.CellDataFeatures<S, T>, ObservableValue<T>> {

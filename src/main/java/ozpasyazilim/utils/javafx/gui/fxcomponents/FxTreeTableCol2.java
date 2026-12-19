@@ -3,7 +3,7 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 import javafx.beans.value.ObservableValue;
 import javafx.scene.control.TreeTableColumn;
 import javafx.scene.control.cell.TreeItemPropertyValueFactory;
-import ozpasyazilim.utils.annotations.FiDraft;
+import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.fiDbOrm.IFxTableCol;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 import ozpasyazilim.utils.fiDbOrm.FiCol;

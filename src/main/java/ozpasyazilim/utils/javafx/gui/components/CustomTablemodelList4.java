@@ -8,7 +8,7 @@
 //import javax.swing.JTable;
 //import javax.swing.table.AbstractTableModel;
 //
-//import ozpasyazilim.utils.datacontainers.OzTableColumn;
+//import ozpasyazilim.utils.fiContainers.OzTableColumn;
 //
 //public abstract class CustomTablemodelList4<E> extends AbstractTableModel {
 //

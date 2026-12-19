@@ -7,7 +7,7 @@
 //import javax.swing.JTable;
 //import javax.swing.table.AbstractTableModel;
 //
-//import ozpasyazilim.utils.datacontainers.OzTableColumn;
+//import ozpasyazilim.utils.fiContainers.OzTableColumn;
 //import ozpasyazilim.utils.fiFnInterface.FourConsumer;
 //import ozpasyazilim.utils.fiFnInterface.TriFunction;
 //import ozpasyazilim.utils.table.TableColStructure2;

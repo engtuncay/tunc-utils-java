@@ -1,3 +1,0 @@
-package ozpasyazilim.utils.datatypes;
-
-

@@ -14,7 +14,7 @@ import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;
 import org.jsoup.select.Elements;
 
-import ozpasyazilim.utils.datacontainers.FcDataTable;
+import ozpasyazilim.utils.fiContainers.FcDataTable;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxEditorFactory;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 

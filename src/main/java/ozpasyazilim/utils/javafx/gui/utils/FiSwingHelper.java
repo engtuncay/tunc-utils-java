@@ -33,7 +33,7 @@
 //import ozpasyazilim.utils.gui.components.ReturnObjectAbs;
 //import ozpasyazilim.utils.gui.components.TableCellrendererCheckBox;
 //import ozpasyazilim.utils.gui.components.TableeditorCheckbox;
-//import ozpasyazilim.utils.datacontainers.OzTableColumn;
+//import ozpasyazilim.utils.fiContainers.OzTableColumn;
 //
 //public class FiSwingHelper {
 //

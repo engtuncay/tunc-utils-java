@@ -3,7 +3,7 @@ package ozpasyazilim.utils.core;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.Fks;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 import javax.net.ssl.HttpsURLConnection;

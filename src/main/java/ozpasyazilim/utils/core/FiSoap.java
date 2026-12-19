@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.core;
 
 import ozpasyazilim.utils.datatypes.Fks;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 import javax.net.ssl.HttpsURLConnection;

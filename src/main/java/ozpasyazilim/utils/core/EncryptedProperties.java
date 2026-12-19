@@ -3,7 +3,7 @@ package ozpasyazilim.utils.core;
 import java.util.Base64;
 import java.util.Properties;
 
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 
 public class EncryptedProperties extends Properties {
 	// private static Base64.Decoder decoder = Base64.getDecoder();

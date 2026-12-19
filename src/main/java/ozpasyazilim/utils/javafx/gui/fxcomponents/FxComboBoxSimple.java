@@ -3,13 +3,13 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 import javafx.collections.ObservableList;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
-import ozpasyazilim.utils.annotations.FiDraft;
+import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemText;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.util.List;

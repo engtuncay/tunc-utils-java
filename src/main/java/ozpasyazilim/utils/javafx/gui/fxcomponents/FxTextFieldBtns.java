@@ -3,7 +3,7 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 import javafx.beans.property.StringProperty;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
-import ozpasyazilim.utils.annotations.FiDraft;
+import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.javafx.FiFxNode;
 import ozpasyazilim.utils.fiDbOrm.OzColType;

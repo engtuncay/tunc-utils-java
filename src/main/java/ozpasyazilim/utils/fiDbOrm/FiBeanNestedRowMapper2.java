@@ -3,7 +3,7 @@ package ozpasyazilim.utils.fiDbOrm;
 import org.apache.commons.beanutils.PropertyUtils;
 import org.jdbi.v3.core.mapper.RowMapper;
 import org.jdbi.v3.core.statement.StatementContext;
-import ozpasyazilim.utils.annotations.FiDraft;
+import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.core.FiReflection;
 
 import java.lang.reflect.InvocationTargetException;

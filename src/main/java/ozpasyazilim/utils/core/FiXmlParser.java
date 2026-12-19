@@ -10,7 +10,7 @@ import org.w3c.dom.Element;
 import org.xml.sax.SAXException;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.fiDbOrm.OzColType;

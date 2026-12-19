@@ -7,7 +7,7 @@ import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.Fkf;
 import ozpasyazilim.utils.datatypes.Fks;
 import ozpasyazilim.utils.fimetas.FimSno;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSql;
 import ozpasyazilim.utils.fiContainers.Fdr;
 

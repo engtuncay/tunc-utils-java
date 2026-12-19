@@ -3,8 +3,8 @@ package ozpasyazilim.utils.fiContainers;
 import ozpasyazilim.utils.core.FiConsole;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
-import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.log.FiMetaLogType;
+import ozpasyazilim.utils.fiLogs.Loghelper;
+import ozpasyazilim.utils.fiLogs.FiMetaLogType;
 
 public class FdrFkbList extends Fdr<FkbList> {
 

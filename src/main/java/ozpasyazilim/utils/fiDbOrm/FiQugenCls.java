@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiDbOrm;
 
 import org.jdbi.v3.core.Jdbi;
-import ozpasyazilim.utils.annotations.FiDraft;
+import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.core.*;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FiListString;
@@ -11,7 +11,7 @@ import ozpasyazilim.utils.javafx.gui.fxcomponents.FxEditorFactory;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fidbanno.*;
 import ozpasyazilim.utils.db.TableScheme;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.repoSql.RepoSqlColumn;
 import ozpasyazilim.utils.fiContainers.Fdr;
 

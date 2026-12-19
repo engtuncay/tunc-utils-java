@@ -6,7 +6,7 @@ import javafx.scene.control.TableColumn;
 import javafx.util.Callback;
 import org.apache.commons.beanutils.PropertyUtils;
 import ozpasyazilim.utils.core.FiException;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 
 public class NestedPropertyValueFactory implements Callback<TableColumn.CellDataFeatures<Object, Object>, ObservableValue<Object>> {
 

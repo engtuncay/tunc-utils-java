@@ -5,7 +5,7 @@ import org.springframework.util.ReflectionUtils;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.PersonEntityTest;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 import ozpasyazilim.utils.fiDbOrm.FiCol;

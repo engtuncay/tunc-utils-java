@@ -3,7 +3,7 @@ package ozpasyazilim.utils.fiDbOrm;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.fidbanno.*;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.core.FiReflection;
 
 import javax.persistence.Column;

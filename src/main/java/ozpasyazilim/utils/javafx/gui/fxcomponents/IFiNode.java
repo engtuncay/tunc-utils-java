@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
-import ozpasyazilim.utils.annotations.FiExpiremental;
+import ozpasyazilim.utils.fiAnnotations.FiExpiremental;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 /**

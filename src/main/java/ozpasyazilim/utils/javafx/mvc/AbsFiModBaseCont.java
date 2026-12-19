@@ -3,7 +3,7 @@ package ozpasyazilim.utils.javafx.mvc;
 import javafx.application.Platform;
 import javafx.stage.Stage;
 import ozpasyazilim.utils.datatypes.Fkb;
-import ozpasyazilim.utils.entity.FiModule;
+import ozpasyazilim.utils.fiEntities.FiModule;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.DialogConf;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxStage;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FiFxWindow;

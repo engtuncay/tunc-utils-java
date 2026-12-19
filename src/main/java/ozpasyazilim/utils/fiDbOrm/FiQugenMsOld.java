@@ -4,7 +4,7 @@ import ozpasyazilim.utils.core.*;
 import ozpasyazilim.utils.datatypes.Fkb;
 //import ozpasyazilim.utils.ficRfcCoding;
 import ozpasyazilim.utils.datatypes.Fkf;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSql;
 import ozpasyazilim.utils.fiContainers.Fdr;

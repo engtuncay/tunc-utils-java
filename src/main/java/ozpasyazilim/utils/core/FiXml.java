@@ -13,7 +13,7 @@ import java.io.*;
 import java.util.Properties;
 
 import com.github.underscore.lodash.U;
-import ozpasyazilim.utils.annotations.FiDraft;
+import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.datatypes.Fkb;
 
 /**

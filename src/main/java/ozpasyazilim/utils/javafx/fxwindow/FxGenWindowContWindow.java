@@ -6,7 +6,7 @@ import ozpasyazilim.utils.javafx.gui.fxcomponents.FxTableViewV2;
 import ozpasyazilim.utils.javafx.mvc.AbsFiModBaseCont;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 
 import java.util.List;
 

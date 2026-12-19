@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.windows;
 
 import ozpasyazilim.utils.core.FiException;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 
 import java.io.*;
 

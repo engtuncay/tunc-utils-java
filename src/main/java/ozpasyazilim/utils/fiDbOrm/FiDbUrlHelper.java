@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiDbOrm;
 
 import ozpasyazilim.utils.core.FiException;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 
 public class FiDbUrlHelper {
 

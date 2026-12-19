@@ -2,8 +2,8 @@ package ozpasyazilim.utils.core;
 
 import org.apache.poi.hssf.usermodel.HSSFDateUtil;
 import org.joda.time.DateTime;
-import ozpasyazilim.utils.annotations.FiDraft;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiAnnotations.FiDraft;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;

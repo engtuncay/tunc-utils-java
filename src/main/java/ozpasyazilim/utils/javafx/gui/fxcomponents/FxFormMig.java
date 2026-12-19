@@ -8,7 +8,7 @@ import ozpasyazilim.utils.core.FiCollection;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.javafx.fxwindow.FxWindowCrudCont;
 import ozpasyazilim.utils.javafx.gui.fxTableViewExtra.EnumColNodeType;
-import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.IFiComp;
 import ozpasyazilim.utils.fiContainers.Fdr;
 import ozpasyazilim.utils.fiDbOrm.FiCol;

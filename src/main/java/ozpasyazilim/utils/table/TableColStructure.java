@@ -6,7 +6,7 @@
 //import java.util.Map;
 //import java.util.Map.Entry;
 //
-//import ozpasyazilim.utils.datacontainers.OzTableColumn;
+//import ozpasyazilim.utils.fiContainers.OzTableColumn;
 //
 //public class TableColStructure {
 //
