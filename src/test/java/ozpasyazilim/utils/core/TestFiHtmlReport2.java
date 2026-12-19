@@ -3,8 +3,8 @@ package ozpasyazilim.utils.core;
 import org.junit.jupiter.api.Test;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.datatypes.PersonEntityTest;
-import ozpasyazilim.utils.table.OzColType;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -4,10 +4,10 @@ import org.jdbi.v3.core.Jdbi;
 import ozpasyazilim.utils.core.*;
 import ozpasyazilim.utils.fidbanno.FiIdGenerationType;
 import ozpasyazilim.utils.fidbanno.FiTable;
-import ozpasyazilim.utils.fidborm.FiReflectClass;
-import ozpasyazilim.utils.fidborm.FiField;
-import ozpasyazilim.utils.fidborm.FiQugenCls;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
+import ozpasyazilim.utils.fiDbOrm.FiField;
+import ozpasyazilim.utils.fiDbOrm.FiQugenCls;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import javax.persistence.Table;
 import java.util.List;

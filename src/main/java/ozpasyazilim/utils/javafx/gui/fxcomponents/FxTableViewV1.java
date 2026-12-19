@@ -29,7 +29,7 @@ import ozpasyazilim.utils.core.FiReflection;
 import ozpasyazilim.utils.javafx.mvc.IFxTableSelectionCont;
 import ozpasyazilim.utils.fiContainers.FnResult;
 import ozpasyazilim.utils.table.OzColSummaryType;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import java.io.File;
 import java.lang.reflect.InvocationTargetException;

@@ -4,9 +4,9 @@ import javafx.beans.value.ObservableValue;
 import javafx.scene.control.TreeTableColumn;
 import javafx.scene.control.cell.TreeItemPropertyValueFactory;
 import ozpasyazilim.utils.annotations.FiDraft;
-import ozpasyazilim.utils.table.IFxTableCol;
-import ozpasyazilim.utils.table.OzColType;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.IFxTableCol;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;

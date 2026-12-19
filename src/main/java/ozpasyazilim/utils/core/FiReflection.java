@@ -4,11 +4,11 @@ import org.apache.commons.beanutils.PropertyUtils;
 import org.springframework.util.ReflectionUtils;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.PersonEntityTest;
-import ozpasyazilim.utils.fidborm.FiReflectClass;
+import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.fidborm.FiField;
-import ozpasyazilim.utils.table.OzColType;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiField;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.beans.PropertyDescriptor;
 import java.lang.reflect.Field;

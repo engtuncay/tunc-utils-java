@@ -6,7 +6,7 @@ import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.javafx.FiFxNode;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import java.util.function.Consumer;
 

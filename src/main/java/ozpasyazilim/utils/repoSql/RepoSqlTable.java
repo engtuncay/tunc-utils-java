@@ -2,7 +2,7 @@ package ozpasyazilim.utils.repoSql;
 
 import ozpasyazilim.utils.entitysql.EntSqlTable;
 import org.jdbi.v3.core.Jdbi;
-import ozpasyazilim.utils.fidborm.AbsRepoGenJdbi;
+import ozpasyazilim.utils.fiDbOrm.AbsRepoGenJdbi;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 import java.util.List;

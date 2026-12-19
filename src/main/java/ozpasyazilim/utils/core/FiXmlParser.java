@@ -12,8 +12,8 @@ import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import java.io.*;
 import java.nio.charset.StandardCharsets;

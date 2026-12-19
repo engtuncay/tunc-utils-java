@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.ficodegen;
 
-import ozpasyazilim.utils.fidborm.FiReflectClass;
-import ozpasyazilim.utils.fidborm.FiField;
+import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
+import ozpasyazilim.utils.fiDbOrm.FiField;
 
 import java.util.HashMap;
 import java.util.List;

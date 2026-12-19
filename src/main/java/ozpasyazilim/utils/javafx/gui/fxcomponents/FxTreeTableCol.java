@@ -5,9 +5,9 @@ import javafx.scene.control.*;
 import javafx.scene.control.cell.CheckBoxTreeTableCell;
 import javafx.scene.control.cell.TreeItemPropertyValueFactory;
 import javafx.util.Callback;
-import ozpasyazilim.utils.table.IFxTableCol;
-import ozpasyazilim.utils.table.OzColType;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.IFxTableCol;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.text.*;
 import java.util.Date;

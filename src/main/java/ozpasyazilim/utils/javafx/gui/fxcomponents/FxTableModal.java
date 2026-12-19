@@ -4,9 +4,9 @@ import javafx.geometry.Pos;
 import ozpasyazilim.utils.core.*;
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.table.OzColSummaryType;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;

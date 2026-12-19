@@ -2,7 +2,7 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.fiContainers.Fdr;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.util.ArrayList;
 import java.util.List;

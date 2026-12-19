@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.core;
 
-import ozpasyazilim.utils.fidborm.FiQueryUtils;
+import ozpasyazilim.utils.fiDbOrm.FiQueryUtils;
 
 import java.util.*;
 import java.util.regex.Matcher;

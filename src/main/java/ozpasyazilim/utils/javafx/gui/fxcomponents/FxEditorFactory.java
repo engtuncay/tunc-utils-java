@@ -13,8 +13,8 @@ import org.reactfx.EventStreams;
 import ozpasyazilim.utils.core.*;
 
 import ozpasyazilim.utils.datatypes.Fkb;
-import ozpasyazilim.utils.fidborm.FiReflectClass;
-import ozpasyazilim.utils.fidborm.FiField;
+import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
+import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemText;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemObj;
 import ozpasyazilim.utils.log.Loghelper;
@@ -22,9 +22,9 @@ import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypes;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.core.FiReflection;
 import ozpasyazilim.utils.fiContainers.Fdr;
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.IFiColHelper;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.IFiColHelper;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import javax.annotation.Nonnull;
 import java.lang.reflect.InvocationTargetException;

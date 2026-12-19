@@ -8,12 +8,12 @@ import javafx.scene.control.cell.CheckBoxTableCell;
 import javafx.util.Callback;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.core.FiString;
-import ozpasyazilim.utils.fidborm.FiField;
+import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.javafx.gui.fxTableViewExtra.EnumColNodeType;
 import ozpasyazilim.utils.core.FiReflection;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypesSpec;
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;

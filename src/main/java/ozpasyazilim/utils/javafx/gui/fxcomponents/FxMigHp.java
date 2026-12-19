@@ -2,8 +2,8 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypesSpec;
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import javax.annotation.Nonnull;
 

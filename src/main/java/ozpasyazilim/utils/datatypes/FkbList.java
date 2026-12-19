@@ -2,7 +2,7 @@ package ozpasyazilim.utils.datatypes;
 
 import ozpasyazilim.utils.core.FiConsole;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.util.*;
 

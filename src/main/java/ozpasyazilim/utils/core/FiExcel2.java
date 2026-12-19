@@ -27,7 +27,7 @@ import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 import ozpasyazilim.utils.table.TableStyleConst;
 import ozpasyazilim.utils.windows.FiWinUtils;
 

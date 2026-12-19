@@ -7,7 +7,7 @@ import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.datatypes.FksList;
 import ozpasyazilim.utils.datatypes.Fks;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;

@@ -2,8 +2,8 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import javafx.collections.ObservableList;
 import javafx.scene.control.*;
-import ozpasyazilim.utils.table.OzColType;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.util.ArrayList;
 import java.util.HashMap;

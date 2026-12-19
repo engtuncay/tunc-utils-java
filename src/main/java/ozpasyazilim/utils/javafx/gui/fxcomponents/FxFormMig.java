@@ -11,8 +11,8 @@ import ozpasyazilim.utils.javafx.gui.fxTableViewExtra.EnumColNodeType;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.IFiComp;
 import ozpasyazilim.utils.fiContainers.Fdr;
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.FiColsUtil;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiColsUtil;
 
 import java.lang.reflect.ParameterizedType;
 import java.util.ArrayList;
@@ -504,7 +504,7 @@ public class FxFormMig<EntClazz> extends FxMigPaneGenView<EntClazz> implements I
 
 //package ozpasyazilim.utils.gui.fxcomponents;
 //
-//import ozpasyazilim.utils.table.FiCol;
+//import ozpasyazilim.utils.fiDbOrm.FiCol;
 //import java.util.List;
 //
 //public class FxFormMigGen extends FxFormMigGen<Object> {

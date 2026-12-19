@@ -1,8 +1,8 @@
 package ozpasyazilim.utils.ficols;// FiCol Class Generation v1
 
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.FicList;
-import ozpasyazilim.utils.fidborm.IFiTableMeta;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FicList;
+import ozpasyazilim.utils.fiDbOrm.IFiTableMeta;
 
 public class FicOksCoding implements IFiTableMeta {
 

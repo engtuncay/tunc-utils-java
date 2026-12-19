@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import javafx.scene.Node;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 public class NodeConfig {
 

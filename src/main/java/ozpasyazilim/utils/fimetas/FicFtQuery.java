@@ -2,10 +2,10 @@ package ozpasyazilim.utils.fimetas;
 
 // Java FiCol Class Generation - v0.4
 
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.FicList;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FicList;
 import ozpasyazilim.utils.datatypes.Fkf;
-import ozpasyazilim.utils.fidborm.AbsFicTable;
+import ozpasyazilim.utils.fiDbOrm.AbsFicTable;
 
 public class FicFtQuery extends AbsFicTable {
 

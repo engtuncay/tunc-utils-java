@@ -2,10 +2,10 @@ package ozpasyazilim.utils.datatypes;
 
 import ozpasyazilim.utils.core.*;
 import ozpasyazilim.utils.ficols.FimFiCol;
-import ozpasyazilim.utils.fidborm.IFiTableMeta;
+import ozpasyazilim.utils.fiDbOrm.IFiTableMeta;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.math.BigDecimal;
 import java.util.*;

@@ -10,7 +10,7 @@ import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemText;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.util.List;
 import java.util.function.Function;

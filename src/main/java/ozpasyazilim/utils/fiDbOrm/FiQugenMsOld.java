@@ -1,0 +1,956 @@
+package ozpasyazilim.utils.fiDbOrm;
+
+import ozpasyazilim.utils.core.*;
+import ozpasyazilim.utils.datatypes.Fkb;
+//import ozpasyazilim.utils.ficRfcCoding;
+import ozpasyazilim.utils.datatypes.Fkf;
+import ozpasyazilim.utils.log.Loghelper;
+import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
+import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSql;
+import ozpasyazilim.utils.fiContainers.Fdr;
+
+import javax.annotation.Nonnull;
+
+/**
+ * FiSql Query Generation Class for Ms-Sql
+ */
+@Deprecated
+public class FiQugenMsOld {
+
+  /**
+   * Update Query Generation
+   * <p>
+   * FiSqlGenConfig Fields Used : iFiTableMeta, ficUpFields, ficWhereFields
+   *
+   * @param fiQuconf
+   * @return
+   */
+  @Deprecated
+  public static String upQueryV2(FiQuconf fiQuconf) {
+
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+
+    // arguments
+    IFiTableMeta iFiTableMeta = fiQuconf.getiFiTableMeta();
+    FicList ficFields = fiQuconf.getFicListQuery();
+
+    // FimOcSql.sfTableName();
+    // FimOcSql.sfTxWhere();
+    // FimQcSql.sfTxUpSetBlock();
+
+    String template = "UPDATE {{sfTableName}} SET {{sfTxUpSetBlock}} \n"
+        + " WHERE {{sfWhere}} ";
+
+    StringBuilder sbTxSetBlock = new StringBuilder();
+    StringBuilder sbTxWhereBlock = new StringBuilder();
+
+    int indexWhereBlock = 0;
+
+    for (FiCol fiCol : ficFields) {
+
+      // if (FiBool.isTrue(fiCol.getBoKeyIdField())) {
+      // if (FiBool.isTrue(boUpdateFieldsOnly)) {
+      // if (FiBool.isTrue(fiCol.getBoUpdateFieldForQuery())) {
+
+      if (FiBool.isTrue(fiCol.getFcBoWhereField())) {
+        indexWhereBlock++;
+        //Loghelper.get(FiSqlGenMs.class).debug("where field: " + fiCol.getFcTxFieldName());
+        sbTxWhereBlock.append(FiQugenUtil.formSqlAssignWitAndByFic(fiCol));
+      } else {
+        sbTxSetBlock.append(FiQugenUtil.formSqlAssignVarWitCommaByFic(fiCol));
+      }
+    }
+
+    FiString.rtrimSb(sbTxWhereBlock, getTxAnd());
+    FiString.rtrimSb(sbTxSetBlock, getTxComma());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFieldBy(FimFcSql.sfTableName(), iFiTableMeta.getITxTableName());
+    fkbParams.addFieldBy(FimFcSql.sfTxUpSetBlock(), sbTxSetBlock.toString());
+    fkbParams.addFieldBy(FimFcSql.sfWhere(), sbTxWhereBlock.toString());
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    if (indexWhereBlock == 0) sql = "no where fields";
+
+    //UPDATE EnmCariEvrakEk SET ceveLnNormalFatura = @ceveLnNormalFatura
+    // WHERE ceveEvrakSeri = @ceveEvrakSeri AND ceveEvrakSira = @ceveEvrakSira AND ceveEvrakTip = @ceveEvrakTip
+
+    return sql;
+  }
+
+  /**
+   * Update Query Generation
+   * <p>
+   * FiSqlGenConfig Fields Used : iFiTableMeta, ficUpFields, ficWhereFields
+   *
+   * @param fiQuconf
+   * @return
+   */
+  @Deprecated
+  public static Fdr upQueryV3(FiQuconf fiQuconf) {
+
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+    Fdr fdr = new Fdr();
+
+    // arguments
+    FicList ficFields = fiQuconf.getFicListQuery();
+    Fkf fkbDataDef = fiQuconf.getFkficDataDef();
+
+    // FimOcSql.sfTableName();
+    // FimOcSql.sfTxWhere();
+    // FimQcSql.sfTxFieldsVarUp();
+    // FimQcSql.sfTxUpSetBlock();
+
+    String template = "UPDATE {{sfTableName}} SET {{sfTxUpSetBlock}} \n"
+        + " WHERE {{sfTxWhere}} ";
+
+    StringBuilder sbTxUpSetBlock = new StringBuilder();
+    StringBuilder sbTxWhereBlock = new StringBuilder();
+
+    String txTableName = null;
+    int indexWhereBlock = 0;
+
+    if (fkbDataDef != null) {
+      txTableName = fkbDataDef.getFimHeaderValNtn(FimFcSpecFields.qcfTxSqTableName());
+    }
+
+    for (FiCol fiCol : ficFields) {
+
+      // if (FiBool.isTrue(fiCol.getBoKeyIdField())) {
+      // if (FiBool.isTrue(boUpdateFieldsOnly)) {
+      // if (FiBool.isTrue(fiCol.getBoUpdateFieldForQuery())) {
+
+      if (txTableName == null && fiCol.getFcTxFieldName().equals(FimFcSpecFields.qcfTxSqTableName().getKey())) {
+        txTableName = fiCol.getFcTxHeader();
+        continue;
+      }
+
+      if (FiBool.isTrue(fiCol.getFcBoWhereField())) {
+        indexWhereBlock++;
+        //Loghelper.get(FiSqlGenMs.class).debug("where field: " + fiCol.getFcTxFieldName());
+        //fiCol.getFcTxFieldName()).append(" = @").append(fiCol.getFcTxFieldName()).append(getTxAnd()
+        sbTxWhereBlock.append(FiQugenUtil.formSqlAssignWitAnd(fiCol.getFcTxFieldName()));
+      } else {
+        sbTxUpSetBlock.append(FiQugenUtil.formSqlAssignVarWitCommaByFic(fiCol));
+      }
+
+    }
+
+    FiString.rtrimSb(sbTxWhereBlock, getTxAnd());
+    FiString.rtrimSb(sbTxUpSetBlock, getTxComma());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFieldBy(FimFcSql.sfTableName(), txTableName);
+    fkbParams.addFieldBy(FimFcSql.sfTxUpSetBlock(), sbTxUpSetBlock.toString());
+    fkbParams.addFieldBy(FimFcSql.sfTxWhere(), sbTxWhereBlock.toString());
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    if (indexWhereBlock == 0 || txTableName == null) {
+      sql = "no where fields or tablename";
+      fdr.setFdTxVal(sql);
+      fdr.setBoResult(false);
+      return fdr;
+    }
+
+    // UPDATE EnmCariEvrakEk SET ceveLnNormalFatura = @ceveLnNormalFatura
+    // WHERE ceveEvrakSeri = @ceveEvrakSeri AND ceveEvrakSira = @ceveEvrakSira AND ceveEvrakTip = @ceveEvrakTip
+    fdr.setBoResult(true);
+    fdr.setFdTxVal(sql);
+
+    return fdr;
+  }
+
+  /**
+   * Update Query Generation
+   * <p>
+   * Config Fields : getFicListTable
+   *
+   * @param ficList
+   * @return fdTxVal
+   */
+  public static Fdr upQueryV4(FicList ficList) {
+    FiQuconf fiQuconf = new FiQuconf();
+    fiQuconf.setFicListQuery(ficList);
+    return upQueryV4(fiQuconf);
+  }
+
+  /**
+   * Update Query Generation
+   * <p>
+   * Config Fields : getFicListTable
+   *
+   * @param fiQuconf
+   * @return
+   */
+  @Deprecated
+  public static Fdr upQueryV4(FiQuconf fiQuconf) {
+
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+    Fdr fdr = new Fdr();
+
+    // arguments
+    FicList ficFields = fiQuconf.getFicListQuery();
+
+    // FimOcSql.sfTableName();
+    // FimOcSql.sfTxWhere();
+    // FimQcSql.sfTxFieldsVarUp();
+    // FimQcSql.sfTxUpSetBlock();
+
+    String template = "UPDATE {{sfTableName}} SET {{sfTxUpSetBlock}} \n"
+        + " WHERE {{sfTxWhere}} ";
+
+    StringBuilder sbTxUpSetBlock = new StringBuilder();
+    StringBuilder sbTxWhereBlock = new StringBuilder();
+
+    String txTableName = null;
+    int indexWhereBlock = 0;
+
+//    if (fkbDataDef != null) {
+//      txTableName = fkbDataDef.getFimHeaderValNtn(FimFtSpecFields.qcfTxSqTableName());
+//    }
+
+    for (FiCol fiCol : ficFields) {
+
+      // if (FiBool.isTrue(fiCol.getBoKeyIdField())) {
+      // if (FiBool.isTrue(boUpdateFieldsOnly)) {
+      // if (FiBool.isTrue(fiCol.getBoUpdateFieldForQuery())) {
+
+      if (FimFcSpecFields.qcfTxSqTableName().getKey().equals(fiCol.getFcTxFieldName())) {
+        txTableName = fiCol.getFcTxHeader();
+        continue;
+      }
+
+      if (FiBool.isTrue(fiCol.getFcBoWhereField())) {
+        indexWhereBlock++;
+        //Loghelper.get(FiSqlGenMs.class).debug("where field: " + fiCol.getFcTxFieldName());
+        //fiCol.getFcTxFieldName()).append(" = @").append(fiCol.getFcTxFieldName()).append(getTxAnd()
+        sbTxWhereBlock.append(FiQugenUtil.formSqlAssignWitAnd(fiCol.getFcTxFieldName()));
+      } else {
+        sbTxUpSetBlock.append(FiQugenUtil.formSqlAssignVarWitCommaByFic(fiCol));
+      }
+
+    }
+
+    FiString.rtrimSb(sbTxWhereBlock, getTxAnd());
+    FiString.rtrimSb(sbTxUpSetBlock, getTxComma());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFieldBy(FimFcSql.sfTableName(), txTableName);
+    fkbParams.addFieldBy(FimFcSql.sfTxUpSetBlock(), sbTxUpSetBlock.toString());
+    fkbParams.addFieldBy(FimFcSql.sfTxWhere(), sbTxWhereBlock.toString());
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    if (indexWhereBlock == 0 || txTableName == null) {
+      sql = "no where fields or tablename";
+      fdr.setFdTxVal(sql);
+      fdr.setBoResult(false);
+      return fdr;
+    }
+
+    // UPDATE EnmCariEvrakEk SET ceveLnNormalFatura = @ceveLnNormalFatura
+    // WHERE ceveEvrakSeri = @ceveEvrakSeri AND ceveEvrakSira = @ceveEvrakSira AND ceveEvrakTip = @ceveEvrakTip
+    fdr.setBoResult(true);
+    fdr.setFdTxVal(sql);
+
+    return fdr;
+  }
+
+  public static Fdr upQueryV1(FiCol qcfTxSqTableName, FicList ficUpFields, FicList ficWhereFields) {
+    return upQueryV1(FiQuconf.buiUpV1(qcfTxSqTableName, ficUpFields, ficWhereFields));
+  }
+
+  @Deprecated
+  public static Fdr upQueryV1(FiQuconf fiQuconf) {
+
+    FiCol qcfTxSqTableName = fiQuconf.getQcfTxSqTableName();
+    FicList ficUpFields = fiQuconf.getFicListUp();
+    FicList ficWhereFields = fiQuconf.getFicListWhere();
+
+    // Oluşturulan update sorgu formatı
+    // UPDATE EnmCariEvrakEk SET ceveLnNormalFatura = @ceveLnNormalFatura
+    // WHERE ceveEvrakSeri = @ceveEvrakSeri AND ceveEvrakSira = @ceveEvrakSira AND ceveEvrakTip = @ceveEvrakTip
+
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+    Fdr fdr = new Fdr();
+
+    // FimOcSql.sfTableName();
+    // FimOcSql.sfTxWhere();
+    // FimQcSql.sfTxUpSetBlock();
+
+    String template = "UPDATE {{sfTableName}} SET {{sfTxUpSetBlock}} \n"
+        + " WHERE {{sfTxWhere}} ";
+
+    StringBuilder sbUpSetBlock = new StringBuilder();
+    StringBuilder sbWhereBlock = new StringBuilder();
+
+    String txTableName = qcfTxSqTableName.getFcTxHeader();
+    int indexWhereBlock = 0;
+
+    for (FiCol fiCol : ficUpFields) {
+      if (FiBool.isTrue(fiCol.getFcBoTransient())) {
+        continue;
+      }
+      sbUpSetBlock.append(FiQugenUtil.formSqlAssignVarWitCommaByFic(fiCol));
+    }
+
+    for (FiCol ficWhereField : ficWhereFields) {
+      if (FiBool.isTrue(ficWhereField.getFcBoTransient())) {
+        continue;
+      }
+      indexWhereBlock++;
+      sbWhereBlock.append(FiQugenUtil.formSqlAssignWitAnd(ficWhereField.getFcTxFieldName()));
+    }
+
+    FiString.rtrimSb(sbWhereBlock, getTxAnd());
+    FiString.rtrimSb(sbUpSetBlock, getTxComma());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFieldBy(FimFcSql.sfTableName(), txTableName);
+    fkbParams.addFieldBy(FimFcSql.sfTxUpSetBlock(), sbUpSetBlock.toString());
+    fkbParams.addFieldBy(FimFcSql.sfTxWhere(), sbWhereBlock.toString());
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    if (indexWhereBlock == 0 || FiString.isEmptyTrim(txTableName)) {
+      sql = "no where fields or tablename";
+      fdr.setFdTxVal(sql);
+      fdr.setBoResult(false);
+      return fdr;
+    }
+
+    fdr.setBoResult(true);
+    fdr.setFdTxVal(sql);
+
+    return fdr;
+  }
+
+  /**
+   * Configs : getQcfTxSqTableName,getFicListWhere
+   *
+   * @param fiQuconf
+   * @return
+   */
+  @Deprecated
+  public static Fdr delQueryV1(FiQuconf fiQuconf) {
+
+    FiCol qcfTxSqTableName = fiQuconf.getQcfTxSqTableName();
+    //FicList ficUpFields  = fiQuconf.getFicListUp();
+    FicList fclWhereFields = fiQuconf.getFicListWhere();
+
+    // Oluşturulan update sorgu formatı
+    // DELETE EnmCariEvrakEk
+    // WHERE ceveEvrakSeri = @ceveEvrakSeri AND ceveEvrakSira = @ceveEvrakSira AND ceveEvrakTip = @ceveEvrakTip
+
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+    Fdr fdr = new Fdr();
+
+    // FimOcSql.sfTableName();
+    // FimOcSql.sfTxWhere();
+    // FimQcSql.sfTxUpSetBlock();
+
+    String template = "DELETE {{sfTableName}} \n"
+        + " WHERE {{sfTxWhere}} ";
+
+    StringBuilder sbWhereBlock = new StringBuilder();
+
+    String txTableName = qcfTxSqTableName.getFcTxHeader();
+    int indexWhereBlock = 0;
+
+    for (FiCol ficWhereField : fclWhereFields) {
+      if (FiBool.isTrue(ficWhereField.getFcBoTransient())) {
+        continue;
+      }
+      indexWhereBlock++;
+      sbWhereBlock.append(FiQugenUtil.formSqlAssignWitAnd(ficWhereField.getFcTxFieldName()));
+    }
+
+    FiString.rtrimSb(sbWhereBlock, getTxAnd());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFieldBy(FimFcSql.sfTableName(), txTableName);
+    fkbParams.addFieldBy(FimFcSql.sfTxWhere(), sbWhereBlock.toString());
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    if (indexWhereBlock == 0 || FiString.isEmptyTrim(txTableName)) {
+      sql = "no where fields or tablename";
+      fdr.setFdTxVal(sql);
+      fdr.setBoResult(false);
+      return fdr;
+    }
+
+    fdr.setBoResult(true);
+    fdr.setFdTxVal(sql);
+
+    return fdr;
+  }
+
+  private static Class<FiQugenMsOld> getClassi() {
+    return FiQugenMsOld.class;
+  }
+
+  @Deprecated
+  public static Fdr insIfNot(FiQuconf fiQuconf) {
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+
+    // arguments
+    IFiTableMeta iFiTableMeta = fiQuconf.getiFiTableMeta();
+    FicList ficUpFields = fiQuconf.getFicListQuery();
+
+    //FimOcgSql.sfTableName();
+    //FimOcgSql.sfTxWhere();
+    //FimOcgSql.sfTxFields();
+    //FimOcgSql.sfTxFieldsVar();
+
+    String template = "DECLARE @__count AS int = 0\n" +
+        "\n" +
+        "SELECT @__count = count(*) FROM {{sfTableName}}\n" +
+        "WHERE {{sfTxWhere}}\n" +
+        "\n" +
+        "IF @__count = 0 \n" +
+        "BEGIN\n" +
+        "  INSERT INTO {{sfTableName}} ({{sfTxFields}})\n" +
+        "  VALUES ({{sfTxFieldsVar}})\n" +
+        "END";
+
+    StringBuilder sbTxFieldsBlock = new StringBuilder();
+    StringBuilder sbTxWhereBlock = new StringBuilder();
+    StringBuilder sbTxFieldsVar = new StringBuilder();
+
+    int indexWhereBlock = 0;
+
+    for (FiCol fiCol : ficUpFields) {
+
+      if (FiBool.isTrue(fiCol.getFcBoTransient())) {
+        continue;
+      }
+
+      if (FiBool.isTrue(fiCol.getFcBoWhereField())) {
+        indexWhereBlock++;
+        //Loghelper.get(FiSqlGenMs.class).debug("where field: " + fiCol.getFcTxFieldName());
+        sbTxWhereBlock.append(FiQugenUtil.formSqlAssignWitAnd(fiCol.getFcTxFieldName()));
+        sbTxFieldsBlock.append(FiQugenUtil.formSqlFieldWitComma(fiCol.getFcTxFieldName()));
+        sbTxFieldsVar.append(FiQugenUtil.formSqlVarWitComma(fiCol.getFcTxFieldName()));
+      }
+    }
+
+    FiString.rtrimSb(sbTxWhereBlock, getTxAnd());
+    FiString.rtrimSb(sbTxFieldsBlock, getTxComma());
+    FiString.rtrimSb(sbTxFieldsVar, getTxComma());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFieldBy(FimFcSql.sfTableName(), iFiTableMeta.getITxTableName());
+    fkbParams.addFieldBy(FimFcSql.sfTxFields(), sbTxFieldsBlock.toString());
+    fkbParams.addFieldBy(FimFcSql.sfTxWhere(), sbTxWhereBlock.toString());
+    fkbParams.addFieldBy(FimFcSql.sfTxFieldsVar(), sbTxFieldsVar.toString());
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    Fdr fdrResult = new Fdr();
+    fdrResult.setFdTxVal(sql);
+
+    if (indexWhereBlock == 0) {
+      fdrResult.setFdTxVal("no where fields");
+      fdrResult.setBoResult(false);
+      fdrResult.setFdTxMessage("no where fields");
+      return fdrResult;
+    }
+
+    fdrResult.setBoResult(true);
+    return fdrResult;
+  }
+
+  /**
+   * Where şartına göre tabloda Kayıt Sayısına Bakar (cand_id olmalı)
+   * <p>
+   * Yoksa, Insert Yapar : Where içine giren alanlarla insert eder, tek id varsa boş satır ekler
+   * <p>
+   * Varsa, Güncelleme sorgusu çalışır: Where içine girmeyen diğer alanları günceller
+   *
+   * @param fiQuconf
+   * @return
+   */
+  @Deprecated
+  public static Fdr insUpdateByCandId(FiQuconf fiQuconf) {
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+
+    // arguments
+    IFiTableMeta iFiTableMeta = fiQuconf.getiFiTableMeta();
+    FicList ficList = fiQuconf.getFicListQuery();
+
+    String txTableName = null;
+
+    if (iFiTableMeta != null) {
+      txTableName = iFiTableMeta.getITxTableName();
+    }
+
+    // FimQcSql.sfTableName();
+
+    //  insert ederken id den başka alan yoksa böyle kayıt edilmeli
+    //  INSERT INTO TabloAdı DEFAULT VALUES
+    // sfTxFieldsIns, sfTxFieldsVarIns sonradan parantez içine alınıyor
+    String template = "--sq202604221135 v1\n" +
+        "DECLARE @__count AS int = 0\n" +
+        "\n" +
+        "SELECT @__count = count(*) FROM {{sfTableName}}\n" +
+        "WHERE {{sfTxWhere}}\n" +
+        "\n" +
+        "IF @__count = 0 \n" +
+        "BEGIN\n" +
+        "  INSERT INTO {{sfTableName}} ({{sfTxFieldsIns}}) \n" +
+        "  VALUES ({{sfTxFieldsVarIns}}) \n" +
+        "END;\n" +
+        "\n" +
+        "UPDATE {{sfTableName}}\n" +
+        "SET {{sfTxFieldsVarUp}}\n" +
+        "WHERE {{sfTxWhere}}\n";
+
+
+    StringBuilder sbTxWhereBlock = new StringBuilder();
+    // boş degilse parantez eklenecek
+    StringBuilder sbTxFieldsIns = new StringBuilder();
+    StringBuilder sbTxFieldsVarIns = new StringBuilder();
+
+    StringBuilder sbTxFieldsVarUp = new StringBuilder();
+
+    int indexWhereBlock = 0;
+
+    for (FiCol fiCol : ficList) {
+
+      Loghelper.get(getClassi()).debug("fiCol: " + fiCol.getFcTxFieldName() + " - BoWhereField " + fiCol.getFcBoWhereField());
+
+      if (fiCol.getFcTxFieldName().equals(FimFcSpecFields.qcfTxSqTableName().getKey())) {
+        txTableName = fiCol.getFcTxHeader();
+        continue;
+      }
+
+      // transient alanlar atlanmalı
+      if (FiBool.isTrue(fiCol.getFcBoTransient())) {
+        continue;
+      }
+      // bazı özel alanlar atlanmalı
+//      if (fiCol.getFcTxFieldName().equals(FimQcSpecFields.qcfTxSqTableName().getKey())) {
+//        txTableName = fiCol.getFcTxHeader();
+//        continue;
+//      }
+
+      if (FiBool.isTrue(fiCol.getFcBoWhereField())) {
+        indexWhereBlock++;
+        //Loghelper.get(FiSqlGenMs.class).debug("where field: " + fiCol.getFcTxFieldName());
+        sbTxWhereBlock.append(FiQugenUtil.formSqlAssignWitAndByFic(fiCol));
+
+        // MEDFIX auto fimE eklenmeli
+        // identity alan inserte eklenemez
+        if (fiCol.getFcTxIdTypeNtn().equals("auto")) {
+          continue;
+        }
+        sbTxFieldsIns.append(FiQugenUtil.formSqlFieldWitCommaByFic(fiCol));
+        sbTxFieldsVarIns.append(FiQugenUtil.formSqlVarWitCommaByFic(fiCol));
+      } else {
+        // auto identity alan update'e eklenemez
+        if (fiCol.getFcTxIdTypeNtn().equals("auto")) {
+          continue;
+        }
+        sbTxFieldsVarUp.append(FiQugenUtil.formSqlAssignVarWitCommaByFic(fiCol));
+      }
+
+    }
+
+    FiString.rtrimSb(sbTxWhereBlock, getTxAnd());
+    FiString.rtrimSb(sbTxFieldsIns, getTxComma());
+    FiString.rtrimSb(sbTxFieldsVarIns, getTxComma());
+    FiString.rtrimSb(sbTxFieldsVarUp, getTxComma());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFim(FimFcSql.sfTableName(), txTableName);
+    fkbParams.addFim(FimFcSql.sfTxWhere(), sbTxWhereBlock.toString());
+    // Insert argümanları
+    fkbParams.addFim(FimFcSql.sfTxFieldsIns(), sbTxFieldsIns.toString());
+    fkbParams.addFim(FimFcSql.sfTxFieldsVarIns(), sbTxFieldsVarIns.toString());
+    // Update argümanları
+    fkbParams.addFim(FimFcSql.sfTxFieldsVarUp(), sbTxFieldsVarUp.toString());
+    // where ortak kullanılır
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    Fdr fdrResult = new Fdr();
+    fdrResult.setFdTxVal(sql);
+
+    if (indexWhereBlock == 0) {
+      fdrResult.setFdTxVal("no where fields");
+      fdrResult.setBoResult(false);
+      fdrResult.setFdTxMessage("no where fields");
+      return fdrResult;
+    }
+
+    fdrResult.setBoResult(true);
+    return fdrResult;
+  }
+
+  /**
+   *
+   * Draft !!!
+   * <p>
+   * Where şartına göre tabloda Kayıt Sayısına Bakar (cand_id olmalı)
+   * <p>
+   * Yoksa, Insert Yapar : Where içine giren alanlarla insert eder, tek id varsa boş satır ekler
+   * <p>
+   * Varsa, Güncelleme sorgusu çalışır: Where içine girmeyen diğer alanları günceller
+   *
+   * @param fiQuconf
+   * @return
+   */
+  @Deprecated
+  public static Fdr insUpdateByIdIdentity(FiQuconf fiQuconf) {
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+
+    // arguments
+    IFiTableMeta iFiTableMeta = fiQuconf.getiFiTableMeta();
+    FicList ficList = fiQuconf.getFicListQuery();
+
+    String txTableName = null;
+
+    if (iFiTableMeta != null) {
+      txTableName = iFiTableMeta.getITxTableName();
+    }
+
+    // FimQcSql.sfTableName();
+
+    //  insert ederken id den başka alan yoksa böyle kayıt edilmeli
+    //  INSERT INTO TabloAdı DEFAULT VALUES
+    // sfTxFieldsIns, sfTxFieldsVarIns sonradan parantez içine alınıyor
+    String template = "--sq202604221140 v1\n" +
+        "DECLARE @__count AS int = 0\n" +
+        "\n" +
+        "SELECT @__count = count(*) FROM {{sfTableName}}\n" +
+        "WHERE {{sfTxWhere}}\n" +
+        "\n" +
+        "IF @__count = 0 \n" +
+        "BEGIN\n" +
+        "  INSERT INTO {{sfTableName}} ({{sfTxFieldsIns}}) \n" +
+        "  VALUES ({{sfTxFieldsVarIns}}) \n" +
+        "END;\n" +
+        "\n" +
+        "UPDATE {{sfTableName}}\n" +
+        "SET {{sfTxFieldsVarUp}}\n" +
+        "WHERE {{sfTxWhere}}\n";
+
+
+    StringBuilder sbTxWhereBlock = new StringBuilder();
+    // boş degilse parantez eklenecek
+    StringBuilder sbTxFieldsIns = new StringBuilder();
+    StringBuilder sbTxFieldsVarIns = new StringBuilder();
+
+    StringBuilder sbTxFieldsVarUp = new StringBuilder();
+
+    int indexWhereBlock = 0;
+
+    for (FiCol fiCol : ficList) {
+
+      Loghelper.get(getClassi()).debug("fiCol: " + fiCol.getFcTxFieldName() + " - BoWhereField " + fiCol.getFcBoWhereField());
+
+      if (fiCol.getFcTxFieldName().equals(FimFcSpecFields.qcfTxSqTableName().getKey())) {
+        txTableName = fiCol.getFcTxHeader();
+        continue;
+      }
+
+      // transient alanlar atlanmalı
+      if (FiBool.isTrue(fiCol.getFcBoTransient())) {
+        continue;
+      }
+      // bazı özel alanlar atlanmalı
+//      if (fiCol.getFcTxFieldName().equals(FimQcSpecFields.qcfTxSqTableName().getKey())) {
+//        txTableName = fiCol.getFcTxHeader();
+//        continue;
+//      }
+
+      if (FiBool.isTrue(fiCol.getFcBoWhereField())) {
+        indexWhereBlock++;
+        //Loghelper.get(FiSqlGenMs.class).debug("where field: " + fiCol.getFcTxFieldName());
+        sbTxWhereBlock.append(FiQugenUtil.formSqlAssignWitAndByFic(fiCol));
+
+        // MEDFIX auto fimE eklenmeli
+        // identity alan inserte eklenemez
+        if (fiCol.getFcTxIdTypeNtn().equals("auto")) {
+          continue;
+        }
+        sbTxFieldsIns.append(FiQugenUtil.formSqlFieldWitCommaByFic(fiCol));
+        sbTxFieldsVarIns.append(FiQugenUtil.formSqlVarWitCommaByFic(fiCol));
+      } else {
+        // auto identity alan update'e eklenemez
+        if (fiCol.getFcTxIdTypeNtn().equals("auto")) {
+          continue;
+        }
+        sbTxFieldsVarUp.append(FiQugenUtil.formSqlAssignVarWitCommaByFic(fiCol));
+      }
+
+    }
+
+    FiString.rtrimSb(sbTxWhereBlock, getTxAnd());
+    FiString.rtrimSb(sbTxFieldsIns, getTxComma());
+    FiString.rtrimSb(sbTxFieldsVarIns, getTxComma());
+    FiString.rtrimSb(sbTxFieldsVarUp, getTxComma());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFim(FimFcSql.sfTableName(), txTableName);
+    fkbParams.addFim(FimFcSql.sfTxWhere(), sbTxWhereBlock.toString());
+    // Insert argümanları
+    fkbParams.addFim(FimFcSql.sfTxFieldsIns(), sbTxFieldsIns.toString());
+    fkbParams.addFim(FimFcSql.sfTxFieldsVarIns(), sbTxFieldsVarIns.toString());
+    // Update argümanları
+    fkbParams.addFim(FimFcSql.sfTxFieldsVarUp(), sbTxFieldsVarUp.toString());
+    // where ortak kullanılır
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    Fdr fdrResult = new Fdr();
+    fdrResult.setFdTxVal(sql);
+
+    if (indexWhereBlock == 0) {
+      fdrResult.setFdTxVal("no where fields");
+      fdrResult.setBoResult(false);
+      fdrResult.setFdTxMessage("no where fields");
+      return fdrResult;
+    }
+
+    fdrResult.setBoResult(true);
+    return fdrResult;
+  }
+
+  /**
+   *
+   * sql başarılı olursa fdTxValue kaydedilir
+   *
+   * @param fiQuconf
+   * @return
+   */
+  public static Fdr insQuery(FiQuconf fiQuconf) {
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+
+    // arguments
+    FicList ficInsFields = fiQuconf.getFicListQuery();
+    Fkf fkbDataDef = fiQuconf.getFkficDataDef();
+
+    //FimQcSql.sfTableName();
+
+    String template = "INSERT INTO {{sfTableName}} ({{sfTxFields}})\n" +
+        "  VALUES ({{sfTxFieldsVar}})";
+
+    StringBuilder sbTxFieldsBlock = new StringBuilder();
+    StringBuilder sbTxFieldsVar = new StringBuilder();
+
+    String txTableName = null;
+    int indexCol = 0;
+
+    if (fkbDataDef != null) {
+      txTableName = fkbDataDef.getFimHeaderValNtn(FimFcSpecFields.qcfTxSqTableName());
+    }
+
+    for (FiCol ficItem : ficInsFields) {
+
+      if (txTableName == null && ficItem.getFcTxFieldName().equals(FimFcSpecFields.qcfTxSqTableName().getKey())) {
+        txTableName = ficItem.getFcTxHeader();
+        continue;
+      }
+
+      if (FiBool.isTrue(ficItem.getFcBoTransient())) {
+        continue;
+      }
+
+      // URFIX (user-assign tipi olursa insert'e eklenmeli)
+      if (!FiString.isEmpty(ficItem.getFcTxIdType())) {
+        continue;
+      }
+
+      indexCol++;
+      sbTxFieldsBlock.append(FiQugenUtil.formSqlFieldWitCommaByFic(ficItem));
+      sbTxFieldsVar.append(FiQugenUtil.formSqlVarWitCommaByFic(ficItem));
+
+    }
+
+    FiString.rtrimSb(sbTxFieldsBlock, getTxComma());
+    FiString.rtrimSb(sbTxFieldsVar, getTxComma());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFieldBy(FimFcSql.sfTableName(), txTableName);
+    fkbParams.addFieldBy(FimFcSql.sfTxFields(), sbTxFieldsBlock.toString());
+    //fkbParams.addFieldBy(FimQcSql.sfTxWhere(), sbTxWhereBlock.toString());
+    fkbParams.addFieldBy(FimFcSql.sfTxFieldsVar(), sbTxFieldsVar.toString());
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    Fdr fdrResult = new Fdr();
+    fdrResult.setFdTxVal(sql);
+
+    if (indexCol == 0) {
+      fdrResult.setBoResult(false);
+      fdrResult.setFdTxVal("no insert fields");
+      fdrResult.setFdTxMessage("no insert fields");
+      return fdrResult;
+    }
+
+    fdrResult.setBoResult(true);
+    return fdrResult;
+  }
+
+  /**
+   *
+   * @param fiQuconf
+   * @return
+   */
+  @Deprecated
+  public static Fdr insQueryV2(FiQuconf fiQuconf) {
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+
+    // arguments
+    Fkf fkfAllFields = fiQuconf.getFkfAll();
+    Fkf fkbDataDefs = fiQuconf.getFkficDataDef();
+
+    //FimQcSql.sfTableName();
+
+    String template = "INSERT INTO {{sfTableName}} ({{sfTxFields}})\n" +
+        "  VALUES ({{sfTxFieldsVar}})";
+
+    StringBuilder sbTxFieldsBlock = new StringBuilder();
+    StringBuilder sbTxFieldsVar = new StringBuilder();
+
+    String txTableName = null;
+    int indexCol = 0;
+
+    if (fkbDataDefs != null) {
+      txTableName = fkbDataDefs.getFimHeaderValNtn(FimFcSpecFields.qcfTxSqTableName());
+    }
+
+    for (FiCol ficItem : fkfAllFields.values()) {
+
+      if (txTableName == null && ficItem.getFcTxFieldName().equals(FimFcSpecFields.qcfTxSqTableName().getKey())) {
+        txTableName = ficItem.getFcTxHeader();
+        continue;
+      }
+
+      if (FiBool.isTrue(ficItem.getFcBoTransient())) {
+        continue;
+      }
+
+      // URFIX (user-assign tipi olursa insert'e eklenmeli)
+      if (!FiString.isEmpty(ficItem.getFcTxIdType())) {
+        continue;
+      }
+
+      indexCol++;
+      sbTxFieldsBlock.append(FiQugenUtil.formSqlFieldWitCommaByFic(ficItem));
+      sbTxFieldsVar.append(FiQugenUtil.formSqlVarWitCommaByFic(ficItem));
+
+    }
+
+    FiString.rtrimSb(sbTxFieldsBlock, getTxComma());
+    FiString.rtrimSb(sbTxFieldsVar, getTxComma());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFieldBy(FimFcSql.sfTableName(), txTableName);
+    fkbParams.addFieldBy(FimFcSql.sfTxFields(), sbTxFieldsBlock.toString());
+    //fkbParams.addFieldBy(FimQcSql.sfTxWhere(), sbTxWhereBlock.toString());
+    fkbParams.addFieldBy(FimFcSql.sfTxFieldsVar(), sbTxFieldsVar.toString());
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    Fdr fdrResult = new Fdr();
+    fdrResult.setFdTxVal(sql);
+
+    if (indexCol == 0) {
+      fdrResult.setBoResult(false);
+      fdrResult.setFdTxVal("no insert fields");
+      fdrResult.setFdTxMessage("no insert fields");
+      return fdrResult;
+    }
+
+    fdrResult.setBoResult(true);
+    return fdrResult;
+  }
+
+  /**
+   * Args : fclInsert
+   * <p>
+   * Configs : getFkfAll,
+   *
+   * @param fiQuconf
+   * @param fclInsert
+   * @return
+   */
+  @Deprecated
+  public static Fdr insQueryV3Custom(FiQuconf fiQuconf, FicList fclInsert) {
+    // Loghelper.get(FiSqlGenMs.class).debug("upQuery called");
+
+    Fdr fdrMain = new Fdr();
+
+    // arguments
+    Fkf fkfAllFields = fiQuconf.getFkfAll();
+
+    //FimQcSql.sfTableName();
+
+    String template = "INSERT INTO {{sfTableName}} ({{sfTxFields}})\n" +
+        " VALUES ( {{sfTxFieldsVar}} )";
+
+    StringBuilder sbTxFieldsBlock = new StringBuilder();
+    StringBuilder sbTxFieldsVar = new StringBuilder();
+
+    String txTableName = null;
+    int indexCol = 0;
+
+    if (fkfAllFields.containsKey(FimFcSpecFields.qcfTxSqTableName().getKey())) {
+      //Loghelper.get(getClassi()).debug("tablo col mevcut");
+      txTableName = fkfAllFields.getFimValue(FimFcSpecFields.qcfTxSqTableName()).getFcTxHeader();
+    }
+
+    if (FiString.isEmpty(txTableName)) return fdrMain.buiBoResult(false, "Tablo ismi tanımlanmamış.");
+
+    for (FiCol ficItem : fclInsert) {
+
+      if (FiBool.isTrue(ficItem.getFcBoTransient())) continue;
+      if (FicUtil.isIdAutoType(ficItem)) continue;
+      if (FicUtil.isDefField(ficItem)) continue;
+
+      indexCol++;
+      sbTxFieldsBlock.append(FiQugenUtil.formSqlFieldWitCommaByFic(ficItem));
+      sbTxFieldsVar.append(FiQugenUtil.formSqlVarWitCommaByFic(ficItem));
+
+    }
+
+    FiString.rtrimSb(sbTxFieldsBlock, getTxComma());
+    FiString.rtrimSb(sbTxFieldsVar, getTxComma());
+
+    Fkb fkbParams = new Fkb();
+    fkbParams.addFieldBy(FimFcSql.sfTableName(), txTableName);
+    fkbParams.addFieldBy(FimFcSql.sfTxFields(), sbTxFieldsBlock.toString());
+    //fkbParams.addFieldBy(FimQcSql.sfTxWhere(), sbTxWhereBlock.toString());
+    fkbParams.addFieldBy(FimFcSql.sfTxFieldsVar(), sbTxFieldsVar.toString());
+
+    String sql = FiString.substitutor(template, fkbParams);
+
+    fdrMain.setFdTxVal(sql);
+
+    if (indexCol == 0) {
+      fdrMain.setBoResult(false);
+      fdrMain.setFdTxVal("no insert fields");
+      fdrMain.setFdTxMessage("Sorgu oluştururken hata oluştu. (no insert fields)");
+      return fdrMain;
+    }
+
+    fdrMain.setBoResult(true);
+    return fdrMain;
+  }
+
+  @Nonnull
+  public static String getTxComma() {
+    return ", ";
+  }
+
+  @Nonnull
+  public static String getTxAnd() {
+    return " AND ";
+  }
+
+}

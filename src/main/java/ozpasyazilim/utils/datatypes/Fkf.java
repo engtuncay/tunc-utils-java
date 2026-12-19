@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.datatypes;
 
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.util.LinkedHashMap;
 import java.util.Map;

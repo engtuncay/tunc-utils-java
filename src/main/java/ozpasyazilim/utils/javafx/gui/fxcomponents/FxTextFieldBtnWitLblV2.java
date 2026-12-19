@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 public class FxTextFieldBtnWitLblV2<EntClazz> extends FxTextFieldBtn<EntClazz> implements IFiNode {
 

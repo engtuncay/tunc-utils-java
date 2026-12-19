@@ -12,10 +12,10 @@ import ozpasyazilim.utils.javafx.gui.fxTableViewExtra.EnumColNodeType;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiContainers.Fdr;
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.FiColsUtil;
-import ozpasyazilim.utils.table.FicList;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiColsUtil;
+import ozpasyazilim.utils.fiDbOrm.FicList;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 import ozpasyazilim.utils.javafx.fxwindow.FxSimpleDialog;
 
 import java.lang.reflect.ParameterizedType;

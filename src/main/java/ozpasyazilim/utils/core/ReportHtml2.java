@@ -3,8 +3,8 @@ package ozpasyazilim.utils.core;
 import org.apache.commons.beanutils.PropertyUtils;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.table.OzColSummaryType;
-import ozpasyazilim.utils.table.OzColType;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.lang.reflect.InvocationTargetException;
 import java.math.BigDecimal;

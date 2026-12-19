@@ -9,13 +9,13 @@ import javafx.scene.web.WebView;
 import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.core.FxPredicateString;
-import ozpasyazilim.utils.fidborm.FiReflectClass;
-import ozpasyazilim.utils.fidborm.FiField;
+import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
+import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
 import ozpasyazilim.utils.javafx.mvc.AbsFiModBaseCont;
 import ozpasyazilim.utils.fiContainers.Fdr;
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.OzColType;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import java.util.ArrayList;
 import java.util.Arrays;

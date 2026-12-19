@@ -13,7 +13,7 @@ import javafx.util.converter.IntegerStringConverter;
 import ozpasyazilim.utils.core.FiException;
 import ozpasyazilim.utils.core.FiNumber;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.table.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
