@@ -4,8 +4,8 @@ import ozpasyazilim.utils.core.FiBool;
 import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.fidborm.FiReflectClass;
 import ozpasyazilim.utils.fidborm.FiField;
-import ozpasyazilim.utils.gui.fxcomponents.FxTreeTableCol;
-import ozpasyazilim.utils.mvc.IFiCol;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxTreeTableCol;
+import ozpasyazilim.utils.javafx.mvc.IFiCol;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -16,10 +16,10 @@ import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.fidbanno.FiTable;
 import ozpasyazilim.utils.fidborm.FiField;
 import ozpasyazilim.utils.fidborm.IFiField;
-import ozpasyazilim.utils.gui.fxcomponents.*;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypes;
 import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
-import ozpasyazilim.utils.mvc.IFiCol;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
+import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.core.FiString;
 import ozpasyazilim.utils.fiContainers.Fdr;
 

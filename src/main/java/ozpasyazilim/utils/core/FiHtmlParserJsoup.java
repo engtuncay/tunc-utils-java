@@ -15,7 +15,7 @@ import org.jsoup.nodes.Element;
 import org.jsoup.select.Elements;
 
 import ozpasyazilim.utils.datacontainers.FcDataTable;
-import ozpasyazilim.utils.gui.fxcomponents.FxEditorFactory;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxEditorFactory;
 import ozpasyazilim.utils.table.FiCol;
 
 public class FiHtmlParserJsoup {

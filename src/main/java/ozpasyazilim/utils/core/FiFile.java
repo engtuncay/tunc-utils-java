@@ -15,7 +15,7 @@ import javax.swing.JFileChooser;
 import javax.swing.filechooser.FileFilter;
 
 import org.apache.commons.io.FilenameUtils;
-import ozpasyazilim.utils.gui.fxcomponents.FxDialogShow;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDialogShow;
 import ozpasyazilim.utils.log.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 

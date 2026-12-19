@@ -1,8 +1,6 @@
 package ozpasyazilim.utils.security;
 
-import javafx.beans.property.ObjectProperty;
-import javafx.beans.property.SimpleObjectProperty;
-import ozpasyazilim.utils.gui.fxcomponents.IFxSecureNode;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.IFxSecureNode;
 
 import java.util.HashSet;
 import java.util.Set;

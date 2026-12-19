@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.table;
 
-import ozpasyazilim.utils.gui.fxcomponents.FxDatePicker;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDatePicker;
 
 import java.util.List;
 

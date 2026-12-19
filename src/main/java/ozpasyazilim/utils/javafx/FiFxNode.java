@@ -4,9 +4,9 @@ import javafx.scene.Node;
 import javafx.scene.control.DatePicker;
 import javafx.scene.control.TextField;
 import org.reactfx.EventStreams;
-import ozpasyazilim.utils.gui.fxcomponents.FxDatePicker;
-import ozpasyazilim.utils.gui.fxcomponents.FxTextField;
-import ozpasyazilim.utils.gui.fxcomponents.FxTextFieldBtn;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxDatePicker;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxTextField;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxTextFieldBtn;
 
 import java.time.Duration;
 import java.util.function.Consumer;

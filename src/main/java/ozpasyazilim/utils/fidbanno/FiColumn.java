@@ -1,7 +1,5 @@
 package ozpasyazilim.utils.fidbanno;
 
-import ozpasyazilim.utils.gui.fxcomponents.FxTextField;
-
 import java.lang.annotation.Retention;
 import java.lang.annotation.Target;
 

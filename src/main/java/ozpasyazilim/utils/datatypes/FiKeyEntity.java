@@ -7,7 +7,7 @@ import ozpasyazilim.utils.fidborm.FiReflectClass;
 import ozpasyazilim.utils.fidborm.FiQueryUtils;
 import ozpasyazilim.utils.fidborm.IFiTableMeta;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.mvc.IFiCol;
+import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.table.FiCol;
 
 import java.lang.reflect.Field;

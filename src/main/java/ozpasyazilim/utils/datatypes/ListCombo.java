@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.datatypes;
 
-import ozpasyazilim.utils.gui.components.ComboItemText;
+import ozpasyazilim.utils.javafx.gui.components.ComboItemText;
 
 import java.util.ArrayList;
 import java.util.Collection;

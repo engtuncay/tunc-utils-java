@@ -9,7 +9,7 @@ import java.util.function.BiFunction;
 
 import ozpasyazilim.utils.datatypes.Fkb;
 import ozpasyazilim.utils.datatypes.FkbList;
-import ozpasyazilim.utils.gui.fxcomponents.FxTableModal;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.FxTableModal;
 import ozpasyazilim.utils.table.FiCol;
 import ozpasyazilim.utils.table.OzColType;
 

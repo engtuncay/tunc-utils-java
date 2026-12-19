@@ -4,7 +4,7 @@ import ozpasyazilim.utils.core.*;
 import ozpasyazilim.utils.ficols.FimFiCol;
 import ozpasyazilim.utils.fidborm.IFiTableMeta;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.mvc.IFiCol;
+import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.table.FiCol;
 
 import java.math.BigDecimal;

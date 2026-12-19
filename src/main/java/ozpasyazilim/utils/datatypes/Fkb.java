@@ -9,7 +9,7 @@ import ozpasyazilim.utils.fidborm.FiField;
 import ozpasyazilim.utils.fidborm.FiQueryUtils;
 import ozpasyazilim.utils.fidborm.IFiTableMeta;
 import ozpasyazilim.utils.log.Loghelper;
-import ozpasyazilim.utils.mvc.IFiCol;
+import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.table.FiCol;
 import ozpasyazilim.utils.table.FicList;
 

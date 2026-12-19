@@ -2,7 +2,7 @@ package ozpasyazilim.utils.core;
 
 import javafx.application.Platform;
 import javafx.scene.paint.Color;
-import ozpasyazilim.utils.gui.fxcomponents.*;
+import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
 import ozpasyazilim.utils.listener.CompoundRunnable;
 import ozpasyazilim.utils.log.Loghelper;
 
