@@ -9,7 +9,7 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.scene.input.KeyEvent;
 import org.reactfx.util.TriConsumer;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
-import ozpasyazilim.utils.table.OzColSummaryType;
+import ozpasyazilim.utils.arsivx.table.OzColSummaryType;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 

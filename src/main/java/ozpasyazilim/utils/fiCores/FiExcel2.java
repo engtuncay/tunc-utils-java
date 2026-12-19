@@ -28,8 +28,8 @@ import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
-import ozpasyazilim.utils.table.TableStyleConst;
-import ozpasyazilim.utils.windows.FiWinUtils;
+import ozpasyazilim.utils.arsivx.table.TableStyleConst;
+import ozpasyazilim.utils.fiMicrosoft.FiWinUtils;
 
 public class FiExcel2 {
 

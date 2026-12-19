@@ -7,7 +7,7 @@ import javafx.event.EventHandler;
 import javafx.geometry.Pos;
 import javafx.scene.control.Button;
 import javafx.scene.control.Tooltip;
-import ozpasyazilim.utils.security.SecurityRight;
+import ozpasyazilim.utils.fiSecurity.SecurityRight;
 
 import java.util.ArrayList;
 import java.util.List;

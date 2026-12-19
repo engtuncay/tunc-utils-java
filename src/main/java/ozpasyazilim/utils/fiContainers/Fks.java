@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiContainers;
 
 import ozpasyazilim.utils.fiCores.*;
-import ozpasyazilim.utils.ficols.FimFiCol;
+import ozpasyazilim.utils.fimetas.ficUtils.FimFiCol;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiDbOrm.FiCol;

@@ -5,7 +5,7 @@ import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
-import ozpasyazilim.utils.table.OzColSummaryType;
+import ozpasyazilim.utils.arsivx.table.OzColSummaryType;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import java.math.BigDecimal;

@@ -2,7 +2,7 @@ package ozpasyazilim.utils.fiCores;
 
 import org.apache.commons.beanutils.PropertyUtils;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
-import ozpasyazilim.utils.table.OzColSummaryType;
+import ozpasyazilim.utils.arsivx.table.OzColSummaryType;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 

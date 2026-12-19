@@ -4,7 +4,7 @@ import de.jensd.fx.glyphs.icons525.Icons525;
 import org.tbee.javafx.scene.layout.MigPane;
 import ozpasyazilim.utils.fiCores.FiApp;
 import ozpasyazilim.utils.fiCores.FiFile;
-import ozpasyazilim.utils.windows.FiWinUtils;
+import ozpasyazilim.utils.fiMicrosoft.FiWinUtils;
 
 public class FxTableMigV1<S> extends MigPane {
 

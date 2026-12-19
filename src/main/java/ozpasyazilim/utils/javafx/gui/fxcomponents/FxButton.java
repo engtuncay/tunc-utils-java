@@ -11,7 +11,7 @@ import javafx.scene.control.Tooltip;
 import org.kordamp.ikonli.javafx.FontIcon;
 import ozpasyazilim.utils.fiCores.FiObserver;
 import ozpasyazilim.utils.fiCores.FiThread;
-import ozpasyazilim.utils.security.SecurityRight;
+import ozpasyazilim.utils.fiSecurity.SecurityRight;
 
 import java.util.ArrayList;
 import java.util.List;

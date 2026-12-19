@@ -32,7 +32,7 @@ import ozpasyazilim.utils.javafx.mvc.IFxTableSelectionCont;
 import ozpasyazilim.utils.fiCores.FiReflection;
 import ozpasyazilim.utils.fiContainers.FnResult;
 import ozpasyazilim.utils.fiDbOrm.FicList;
-import ozpasyazilim.utils.table.OzColSummaryType;
+import ozpasyazilim.utils.arsivx.table.OzColSummaryType;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 

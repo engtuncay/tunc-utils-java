@@ -6,7 +6,7 @@ import javafx.scene.control.Button;
 import javafx.scene.input.KeyEvent;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxMigPane;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.IFiNode;
-import ozpasyazilim.utils.table.OzColSummaryType;
+import ozpasyazilim.utils.arsivx.table.OzColSummaryType;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import java.text.Format;

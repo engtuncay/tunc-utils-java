@@ -11,7 +11,7 @@ import ozpasyazilim.utils.fiCores.FiRunTime;
 import ozpasyazilim.utils.fiContainers.Fkb;
 
 import ozpasyazilim.utils.fiContainers.Fkf;
-import ozpasyazilim.utils.jdbi.FiKeyBeanMapper;
+import ozpasyazilim.utils.fiJdbi.FiKeyBeanMapper;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 

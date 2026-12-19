@@ -35,7 +35,7 @@ import ozpasyazilim.utils.javafx.mvc.IFiModCont;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.fiDbOrm.IFiColHelper;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
-import ozpasyazilim.utils.windows.FiWinUtils;
+import ozpasyazilim.utils.fiMicrosoft.FiWinUtils;
 
 /**
  * URREV metodları statik yapalım 17-09-2024

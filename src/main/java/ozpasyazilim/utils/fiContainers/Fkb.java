@@ -3,7 +3,7 @@ package ozpasyazilim.utils.fiContainers;
 
 import javafx.beans.property.StringProperty;
 import ozpasyazilim.utils.fiCores.*;
-import ozpasyazilim.utils.ficols.FimFiCol;
+import ozpasyazilim.utils.fimetas.ficUtils.FimFiCol;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
 import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.fiDbOrm.FiQueryUtils;

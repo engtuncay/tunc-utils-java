@@ -3,7 +3,7 @@ package ozpasyazilim.utils.fiCores;
 import javafx.application.Platform;
 import javafx.scene.paint.Color;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
-import ozpasyazilim.utils.listener.CompoundRunnable;
+import ozpasyazilim.utils.arsivx.listener.CompoundRunnable;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 
 import java.util.function.Supplier;

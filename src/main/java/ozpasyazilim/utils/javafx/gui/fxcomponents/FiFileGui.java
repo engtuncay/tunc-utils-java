@@ -2,7 +2,7 @@ package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import javafx.stage.DirectoryChooser;
 import javafx.stage.FileChooser;
-import ozpasyazilim.utils.windows.FiWinUtils;
+import ozpasyazilim.utils.fiMicrosoft.FiWinUtils;
 
 import java.io.File;
 

@@ -9,7 +9,7 @@ import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.javafx.fxwindow.FxWindowFormCont;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;
 import ozpasyazilim.utils.fiContainers.Fdr;
-import ozpasyazilim.utils.windows.FiWinUtils;
+import ozpasyazilim.utils.fiMicrosoft.FiWinUtils;
 
 public class FxTableMigV2<EntClazz> extends MigPane {
 

@@ -4,7 +4,7 @@ import org.jdbi.v3.core.Handle;
 import org.jdbi.v3.core.Jdbi;
 import ozpasyazilim.utils.fiCores.FiException;
 import ozpasyazilim.utils.fiContainers.Fkb;
-import ozpasyazilim.utils.jdbi.FiKeyBeanMapper;
+import ozpasyazilim.utils.fiJdbi.FiKeyBeanMapper;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.fiContainers.Fdr;
 

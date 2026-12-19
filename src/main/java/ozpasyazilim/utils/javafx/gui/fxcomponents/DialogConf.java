@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.javafx.gui.fxcomponents;
 
 import javafx.scene.Node;
-import ozpasyazilim.utils.fidbanno.FiTable;
+import ozpasyazilim.utils.fiDbAnno.FiTable;
 
 /**
  * Dialog (Modal) Window Config

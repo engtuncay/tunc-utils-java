@@ -1,9 +1,9 @@
 package ozpasyazilim.utils.fiDbOrm;
 
 import ozpasyazilim.utils.fiCores.FiString;
-import ozpasyazilim.utils.fidbanno.FiCollation;
-import ozpasyazilim.utils.fidbanno.FiSqlDateTypes;
-import ozpasyazilim.utils.fidbanno.FiIdGenerationType;
+import ozpasyazilim.utils.fiDbAnno.FiCollation;
+import ozpasyazilim.utils.fiDbAnno.FiSqlDateTypes;
+import ozpasyazilim.utils.fiDbAnno.FiIdGenerationType;
 
 import javax.persistence.TemporalType;
 import java.util.List;

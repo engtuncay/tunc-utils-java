@@ -28,7 +28,7 @@ import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiCores.FiReflection;
 import ozpasyazilim.utils.javafx.mvc.IFxTableSelectionCont;
 import ozpasyazilim.utils.fiContainers.FnResult;
-import ozpasyazilim.utils.table.OzColSummaryType;
+import ozpasyazilim.utils.arsivx.table.OzColSummaryType;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 
 import java.io.File;

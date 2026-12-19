@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiLogs;
 
-import ozpasyazilim.utils.fidbanno.FiTable;
+import ozpasyazilim.utils.fiDbAnno.FiTable;
 
 /**
  * Fie: Fi - Entity Log (Util Library)
