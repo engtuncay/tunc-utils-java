@@ -14,6 +14,8 @@ public abstract class AbsFecTable {
 
   public abstract Fkf getFkfAll();
 
+  //--end abstract methods
+
   // Kalıtım için metodlar
 
   /**
@@ -21,7 +23,7 @@ public abstract class AbsFecTable {
    * <p>
    * alt sınıflarda override edilmelidir
    *
-   * @return
+   * @return FicList
    */
   public FicList getFicListPk() {
     return new FicList();
@@ -57,28 +59,7 @@ public abstract class AbsFecTable {
     return qcfTxSqTableNameNtn().getFcTxHeader();
   }
 
-  //--- AbsFicTable için eklendi - sonradan çıkarılacak (2026-11-13)
-  public static String getTxTableName() {
-    return "";
-  }
-
-  public String getITxTableName() {
-    return getTxTableName();
-  }
-
-  public String getITxPrefix() {
-    return "";
-  }
-
-  public FicList genITableCols() {
-    return new FicList();
-  }
-
-  public FicList genITableColsTrans() {
-    return new FicList();
-  }
-
-  //---end
 
 
-}
+
+}//---end class
