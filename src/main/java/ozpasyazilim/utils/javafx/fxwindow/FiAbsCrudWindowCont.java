@@ -3,7 +3,7 @@ package ozpasyazilim.utils.javafx.fxwindow;
 import de.jensd.fx.glyphs.icons525.Icons525;
 import javafx.scene.input.KeyCode;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxButton;
-import ozpasyazilim.utils.fimetas.MetaCrudConstant;
+import ozpasyazilim.utils.fiMetas.MetaCrudConstant;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;
 
 /**

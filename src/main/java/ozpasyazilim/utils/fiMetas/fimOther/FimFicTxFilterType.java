@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.fimetas.fimOther;
+package ozpasyazilim.utils.fiMetas.fimOther;
 
 import ozpasyazilim.utils.fiContainers.FiMeta;
 

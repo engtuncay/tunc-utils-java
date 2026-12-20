@@ -11,7 +11,7 @@ import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.javafx.gui.fxTableViewExtra.EnumColNodeType;
 import ozpasyazilim.utils.fiCores.FiReflection;
-import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypesSpec;
+import ozpasyazilim.utils.fiMetas.fimCodegen.FimFcFiTypesSpec;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.fiDbOrm.OzColType;
 

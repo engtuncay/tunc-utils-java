@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.fimetas.ficUtils;// FiCol Class Generation v1
+package ozpasyazilim.utils.fiMetas.ficUtils;// FiCol Class Generation v1
 
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.fiDbOrm.FicList;

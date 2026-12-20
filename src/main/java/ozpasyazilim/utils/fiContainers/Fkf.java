@@ -1,6 +1,6 @@
 package ozpasyazilim.utils.fiContainers;
 
-import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
+import ozpasyazilim.utils.fiMetas.fimCodegen.FimFcSpecFields;
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 
 import java.util.LinkedHashMap;

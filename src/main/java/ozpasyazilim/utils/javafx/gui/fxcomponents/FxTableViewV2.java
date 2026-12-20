@@ -21,11 +21,11 @@ import ozpasyazilim.utils.fiAnnotations.FiDraft;
 import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.fiContainers.Fkb;
 
-import ozpasyazilim.utils.fimetas.FicFtQuery;
+import ozpasyazilim.utils.fiMetas.FicFtQuery;
 import ozpasyazilim.utils.javafx.gui.components.FxTableCellValueFactoryForFkb;
 import ozpasyazilim.utils.javafx.gui.fxTableViewExtra.NestedPropertyValueFactory;
 import ozpasyazilim.utils.fiLogs.Loghelper;
-import ozpasyazilim.utils.fimetas.fimOther.FimFicTxFilterType;
+import ozpasyazilim.utils.fiMetas.fimOther.FimFicTxFilterType;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.javafx.mvc.IFxTableCont;
 import ozpasyazilim.utils.javafx.mvc.IFxTableSelectionCont;

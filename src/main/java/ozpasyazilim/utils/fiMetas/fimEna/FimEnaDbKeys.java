@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.fimetas.fimEna;// Java FiMeta Class Generation - v0.4
+package ozpasyazilim.utils.fiMetas.fimEna;// Java FiMeta Class Generation - v0.4
 
 import ozpasyazilim.utils.fiContainers.FiMeta;
 

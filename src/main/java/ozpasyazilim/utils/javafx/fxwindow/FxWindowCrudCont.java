@@ -5,7 +5,7 @@ import javafx.scene.input.KeyCode;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxButton;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxFormMig;
 import ozpasyazilim.utils.javafx.FiIconPack;
-import ozpasyazilim.utils.fimetas.MetaCrudConstant;
+import ozpasyazilim.utils.fiMetas.MetaCrudConstant;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;
 import ozpasyazilim.utils.fiContainers.Fdr;
 

@@ -1,7 +1,7 @@
 package ozpasyazilim.utils.fiDbOrm;
 
-import ozpasyazilim.utils.fimetas.fimCodegen.FimFcIdTypes;
-import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
+import ozpasyazilim.utils.fiMetas.fimCodegen.FimFcIdTypes;
+import ozpasyazilim.utils.fiMetas.fimCodegen.FimFcSpecFields;
 
 public class FicUtil {
 

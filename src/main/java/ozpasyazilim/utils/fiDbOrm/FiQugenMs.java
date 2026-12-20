@@ -6,9 +6,9 @@ import ozpasyazilim.utils.fiCores.FiString;
 import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.fiContainers.Fkf;
 import ozpasyazilim.utils.fiContainers.Fks;
-import ozpasyazilim.utils.fimetas.FimSno;
+import ozpasyazilim.utils.fiMetas.FimSno;
 import ozpasyazilim.utils.fiLogs.Loghelper;
-import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSql;
+import ozpasyazilim.utils.fiMetas.fimCodegen.FimFcSql;
 import ozpasyazilim.utils.fiContainers.Fdr;
 
 import javax.annotation.Nonnull;

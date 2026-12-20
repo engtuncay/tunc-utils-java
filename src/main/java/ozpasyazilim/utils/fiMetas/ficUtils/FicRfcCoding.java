@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.fimetas.ficUtils;
+package ozpasyazilim.utils.fiMetas.ficUtils;
 
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.fiDbOrm.OzColType;

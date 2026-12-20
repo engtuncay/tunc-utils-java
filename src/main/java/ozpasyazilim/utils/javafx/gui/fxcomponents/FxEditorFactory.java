@@ -18,7 +18,7 @@ import ozpasyazilim.utils.fiDbOrm.FiField;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemText;
 import ozpasyazilim.utils.javafx.gui.components.ComboItemObj;
 import ozpasyazilim.utils.fiLogs.Loghelper;
-import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypes;
+import ozpasyazilim.utils.fiMetas.fimCodegen.FimFcFiTypes;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiCores.FiReflection;
 import ozpasyazilim.utils.fiContainers.Fdr;

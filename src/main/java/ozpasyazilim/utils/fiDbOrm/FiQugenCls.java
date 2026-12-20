@@ -6,7 +6,7 @@ import ozpasyazilim.utils.fiCores.*;
 import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.fiContainers.FiListString;
 import ozpasyazilim.utils.fiEntities.entitysql.EntSqlColumn;
-import ozpasyazilim.utils.fimetas.ficUtils.FicRfcCoding;
+import ozpasyazilim.utils.fiMetas.ficUtils.FicRfcCoding;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.FxEditorFactory;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiDbAnno.*;

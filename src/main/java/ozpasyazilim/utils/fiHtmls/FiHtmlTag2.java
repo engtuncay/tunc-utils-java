@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.fihtmls;
+package ozpasyazilim.utils.fiHtmls;
 
 public class FiHtmlTag2 {
 

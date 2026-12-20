@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.fipdf;
+package ozpasyazilim.utils.fiPdf;
 
 import org.apache.pdfbox.io.MemoryUsageSetting;
 import org.apache.pdfbox.multipdf.PDFMergerUtility;

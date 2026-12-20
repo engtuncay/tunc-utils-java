@@ -15,8 +15,8 @@ import ozpasyazilim.utils.fiCores.FiBool;
 
 import ozpasyazilim.utils.fiContainers.Fkb;
 import ozpasyazilim.utils.fiDbAnno.FiTable;
-import ozpasyazilim.utils.fimetas.fimCodegen.FimFcFiTypes;
-import ozpasyazilim.utils.fimetas.fimCodegen.FimFcSpecFields;
+import ozpasyazilim.utils.fiMetas.fimCodegen.FimFcFiTypes;
+import ozpasyazilim.utils.fiMetas.fimCodegen.FimFcSpecFields;
 import ozpasyazilim.utils.javafx.gui.fxcomponents.*;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiCores.FiString;

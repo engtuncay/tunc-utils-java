@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.fimetas;
+package ozpasyazilim.utils.fiMetas;
 
 // Java FiCol Class Generation - v0.4
 

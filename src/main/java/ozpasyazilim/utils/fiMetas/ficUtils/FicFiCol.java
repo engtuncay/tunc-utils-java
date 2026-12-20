@@ -1,4 +1,4 @@
-package ozpasyazilim.utils.fimetas.ficUtils;// Java FiCol Class Generation - v0.4
+package ozpasyazilim.utils.fiMetas.ficUtils;// Java FiCol Class Generation - v0.4
 
 import ozpasyazilim.utils.fiDbOrm.FiCol;
 import ozpasyazilim.utils.fiDbOrm.FicList;
