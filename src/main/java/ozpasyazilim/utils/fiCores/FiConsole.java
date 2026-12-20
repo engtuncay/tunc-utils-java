@@ -19,8 +19,7 @@ public class FiConsole {
   private static Set<String> logSingleSet;
   private static Map<String, Integer> logCountMap;
 
-  public static <T> void printTable(List<T> listobjects, BiFunction<T, Integer, String> funcPrint,
-                                    Integer numberofcol) {
+  public static <T> void printTable(List<T> listobjects, BiFunction<T, Integer, String> funcPrint, Integer numberofcol) {
 
     for (Iterator iterator = listobjects.iterator(); iterator.hasNext(); ) {
 
