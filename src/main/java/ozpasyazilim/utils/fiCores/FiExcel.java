@@ -28,7 +28,7 @@ import org.javatuples.Pair;
 import ozpasyazilim.utils.fiContainers.*;
 import ozpasyazilim.utils.fiDbOrm.FiReflectClass;
 import ozpasyazilim.utils.fiDbOrm.FiField;
-import ozpasyazilim.utils.fiLogs.LogListener;
+//import ozpasyazilim.utils.fiLogs.LogListener;
 import ozpasyazilim.utils.javafx.mvc.IFiCol;
 import ozpasyazilim.utils.fiLogs.Loghelper;
 import ozpasyazilim.utils.javafx.mvc.IFiModCont;
@@ -178,7 +178,7 @@ public class FiExcel {
     } catch (FileNotFoundException e1) {
       Loghelper.debugException(getClass(), e1);
       //FIXME
-      LogListener.setLogMessage("Excel Dosya Bulunamadı.");
+      //LogListener.setLogMessage("Excel Dosya Bulunamadı.");
     } catch (IOException e2) {
       Loghelper.debugException(getClass(), e2);
       //LogListener.setLogMessageAndDetail("IO Hatası Oluştu.", e2);
@@ -2096,10 +2096,10 @@ public class FiExcel {
 
     } catch (FileNotFoundException e1) {
       Loghelper.debugException(getClass(), e1);
-      LogListener.setLogMessage("Excel Dosya Bulunamadı.");
+      //LogListener.setLogMessage("Excel Dosya Bulunamadı.");
     } catch (IOException e2) {
       Loghelper.debugException(getClass(), e2);
-      LogListener.setLogMessageAndDetail("IO Hatası Oluştu.", e2);
+      //LogListener.setLogMessageAndDetail("IO Hatası Oluştu.", e2);
     }
 
 
