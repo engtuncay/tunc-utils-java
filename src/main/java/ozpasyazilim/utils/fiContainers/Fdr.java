@@ -387,16 +387,19 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
     return value;
   }
 
-  public EntClazz getValueInit() {
-    if (value == null) {
-      if (value instanceof List) {
-        value = (EntClazz) new ArrayList<>();
-      } else {
-        Loghelper.get(getClass()).debug("getValueInit List Türü Degil");
-      }
-    }
-    return value;
-  }
+  // hatalı çalışıyor getValueOr kullan
+//  public EntClazz getValueInit() {
+//    if (value == null) {
+//      Loghelper.get(getClass()).debug("value null- tür tespit edilemez");
+//    } else {
+//      if (value instanceof List) {
+//        value = (EntClazz) new ArrayList<>();
+//      } else {
+//        Loghelper.get(getClass()).debug("getValueInit List Türü Degil");
+//      }
+//    }
+//    return value;
+//  }
 
   public String getValueAsString() {
     if (value == null) return null;
@@ -718,6 +721,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
     if (fdr2.getValue() != null && getValue() instanceof List && fdr2.getValue() instanceof List) {
 
       List listData = (List) fdr2.getValue();
+      Loghelper.get(getClass()).debug("Combine List Data: Belge Size: " + listData.size());
 
       if (getValue() == null) {
         setValue((EntClazz) listData);
