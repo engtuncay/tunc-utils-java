@@ -10,7 +10,6 @@ import java.util.*;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
-
 import javax.swing.JFileChooser;
 import javax.swing.filechooser.FileFilter;
 
@@ -335,6 +334,11 @@ public class FiFile {
 
   }
 
+  /**
+   * C:\temp içerisine html dosyayı yazar
+   *
+   * @param content
+   */
   public static void saveHtmlContentToFile(String content) {
 
     String timestamp = FiDate.datetoString_timestampt3(new Date());
@@ -597,7 +601,7 @@ public class FiFile {
     } catch (IOException e) {
       Loghelper.get(FiFile.class).error(FiException.exTosMain(e));
       fdrMain.addLogErrorFe("Dosya açılırken hata oluştu.");
-      fdrMain.setBoResult(false,e);
+      fdrMain.setBoResult(false, e);
       return fdrMain;
     }
     return fdrMain;
