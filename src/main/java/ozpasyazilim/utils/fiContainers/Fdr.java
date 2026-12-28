@@ -387,7 +387,7 @@ public class Fdr<EntClazz> implements IFdr<EntClazz> {
     return value;
   }
 
-  // hatalı çalışıyor getValueOr kullan
+  // value null olunca init yapamaz , getValueOr kullan
 //  public EntClazz getValueInit() {
 //    if (value == null) {
 //      Loghelper.get(getClass()).debug("value null- tür tespit edilemez");
